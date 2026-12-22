@@ -1,0 +1,78 @@
+@font-face {
+    font-family: "VCR OSD Mono";
+    src: url('static/VCR_OSD_MONO_1.001.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    font-family: "VCR OSD Mono", monospace;
+}
+
+body {
+    box-sizing: border-box;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0px;
+    padding: 1em;
+    background-color: #000;
+    color: #fff;
+    font-size: 18px;
+    font-family: "VCR OSD Mono", monospace;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    gap: 1em;
+}
+
+main{
+    flex: 1;
+}
+
+.centered{
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: fit-content;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.centered img{
+    max-width: 100%;
+    height: auto;
+}
+
+a.button {
+    display: flex;
+    padding: 8px;
+    font-size: 18px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-left: 2px solid #fff;
+    border-right: 2px solid #fff;
+    cursor: pointer;
+    text-decoration: none;
+    user-select: none;
+}
+
+a.button:hover{
+    border-left: 2px solid #ff0;
+    border-right: 2px solid #ff0;
+}
+
+.button.button-selected {
+    color: #ff0;
+    border-left: 2px solid #ff0;
+    border-right: 2px solid #ff0;
+}

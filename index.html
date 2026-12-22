@@ -3,12 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="icon" type="image/png" href="/static/lemionindustries.png">
+	<meta name="color-scheme" content="dark">
+	<link rel="preload" href="/static/VCR_OSD_MONO_1.001.ttf" as="font" type="font/ttf" crossorigin>
+    <title>Lemion Industries</title>
+    <link rel="stylesheet" href="/index.css">
 </head>
 <body>
-    <center>
-        <h1>THIS PAGE IS</h1>
-        <img src="./static/underconstruction.png" width="400px">
-    </center>
+	<nav>
+		<a class="button button-selected" href="/">PROCESS OVERVIEW</a>
+		<a class="button">ALARMS</a>
+		<a class="button" href="/shenanigans/">SHENANIGANS</a>
+	</nav>
+	<!--"Process Overview" page-->
+	<main>
+		<div class="centered">
+			<img src="/static/lemionindustries-text.png" width="731" height="128">
+			<span>(This page is under construction)</span>
+		</div>
+	</main>
 </body>
+<script type="speculationrules">
+{
+	"prerender": [{
+		"where": {"href_matches": "/*"},
+		"eagerness": "moderate"
+	}]
+}
+</script>
 </html>
