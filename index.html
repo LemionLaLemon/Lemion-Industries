@@ -5,21 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/png" href="/static/lemionindustries.png">
 	<meta name="color-scheme" content="dark">
+	<meta name="description" content="Lemion Industries - I have no clue what we do here, we own one MeteoBench I guess">
 	<link rel="preload" href="/static/VCR_OSD_MONO_1.001.ttf" as="font" type="font/ttf" crossorigin>
     <title>Lemion Industries</title>
     <link rel="stylesheet" href="/index.css">
 </head>
 <body>
-	<nav>
-		<a class="button button-selected" href="/">PROCESS OVERVIEW</a>
-		<a class="button">ALARMS</a>
-		<a class="button" href="/shenanigans/">SHENANIGANS</a>
-	</nav>
+	<script src="/components/navbar.js"></script>
 	<!--"Process Overview" page-->
 	<main>
-		<div class="centered">
-			<img src="/static/lemionindustries-text.png" width="731" height="128">
-			<span>(This page is under construction)</span>
+		<h1>Announcements</h1>
+		<div class="mainitem">
+			<img src="/static/meteobench.png" alt="MeteoBench software box art" style="max-width: 15em; height: auto;">
+			<div class="text">
+				<h2>Launch of MeteoBench</h2>
+				<p>It works so<br>yeet</p>
+				<p>Small meterological software used to read and plot .wlog v1 and v2 files.<br>Now includes:</p>
+				<ul>
+					<li>Plotting</li>
+					<li>Record validation</li>
+				</ul>
+				<a class="newtab" target="_blank" href="https://git.pdnode.com/Lemion/MeteoBench/releases">View on Pdnode Git </a>
+			</div>
+		</div>
+		<br>
+		<div class="mainitem">
+			<div class="text">
+				<h2>DSS Library in Collaboration with InterATOM Power</h2>
+				<p>InterATOM Power has requested Lemion Industries to collaborate on the Document Search Service Library.<br>We have provided them with the software and hostings.<br>InterATOM Documents are now properly catalogued and hosted on the DSS.</p>
+				<a class="newtab" target="_blank" href="https://dss.interatom.online/">Go to the InterATOM DSS </a>				<br>
+				<br>
+				<img src="/static/dss.png" alt="Screenshot of the InterATOM Document Search Service" style="max-height: 20em;">
+			</div>
 		</div>
 	</main>
 </body>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="/static/lemionindustries.png">
+	<meta name="color-scheme" content="dark">
+	<link rel="preload" href="/static/VCR_OSD_MONO_1.001.ttf" as="font" type="font/ttf" crossorigin>
+    <title>Lemion Industries > Page Failure</title>
+    <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+	<script src="/components/navbar.js"></script>
+    <main>
+		<div class="centered">
+			<img src="/static/lemionindustries-text.png" width="731" height="128">
+			<span>(This page does not exist)</span>
+            <hr width="150">
+            <a href="mailto:lemiondx@gmail.com?subject=Lemion Industries 404 page encounter&body=Hello, I ran into a 404 page on Lemion Industries.%0D%0ACan you check if the page really doesn't exist?%0D%0A%0D%0AAdditional Information (page you came from, page you tried to find, etc.): %0D%0A%0D%0AThanks in advance.">Email Lemion to check for you if the page really doesn't exist</a>
+            <a href="/">Return to Process Overview</a>
+		</div>
+	</main>
+</body>
+<script type="speculationrules">
+{
+	"prerender": [{
+		"where": {"href_matches": "/*"},
+		"eagerness": "moderate"
+	}]
+}
+</script>
+</html>

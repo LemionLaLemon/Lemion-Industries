@@ -69,10 +69,52 @@ a.button {
 a.button:hover{
     border-left: 2px solid #ff0;
     border-right: 2px solid #ff0;
+    border-bottom: none;
 }
 
 .button.button-selected {
     color: #ff0;
     border-left: 2px solid #ff0;
     border-right: 2px solid #ff0;
+}
+
+ul {
+    list-style-type: "▪ ";
+}
+
+.mainitem {
+    display: flex;
+    flex-direction: row;
+    border: 1px solid #fff;
+    padding: 1em;
+}
+
+.mainitem h1, h2, h3 {
+    margin: 0 0 0.5em;
+}
+
+a {
+    color: #fff;
+    cursor: pointer;
+    text-decoration: none;
+    border-bottom: 1px solid #fff;
+}
+
+a.newtab::after {
+    content: "";
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    background-color: currentColor;
+    mask: url("/static/newtab.png") center / contain no-repeat;
+}
+
+a:hover {
+    color: #ff0;
+    border-bottom: 1px solid #ff0;
+}
+
+.mainitem.text {
+    display: flex;
+    flex-direction: row;
 }
