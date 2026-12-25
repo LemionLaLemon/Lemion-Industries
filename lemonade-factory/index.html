@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="/static/lemionindustries.png">
+	<meta name="color-scheme" content="dark">
+	<meta name="description" content="Lemonade Factory Simumlation">
+	<link rel="preload" href="/static/VCR_OSD_MONO_1.001.ttf" as="font" type="font/ttf" crossorigin>
+    <title>Lemion Industries > Lemonade Factory</title>
+    <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+	<script src="/components/navbar.js"></script>
+	<main>
+        
+	</main>
+    <dialog closedby="any" id="explanation" open>
+        <h1>Things to know:</h1>
+        <ul>
+            <li>You are running your own unit of the Lemion Industries Lemonade Factory</li>
+            <li>Please maintain proper ratios or chemistry sampling will reject an entire batch :<<br>(1.5 Lemon Juice : 1 Sugar)</li>
+            <li>You are contributing to the global production amount of lemonade</li>
+            <li>You will not be paid for your work,<br>but you may put "Control Room Operator, Lemion Industries Lemonade Factory"<br>on your CV</li>
+        </ul>
+        <button command="close" commandfor="explanation">CLOSE</button>
+    </dialog>
+</body>
+<script type="speculationrules">
+{
+	"prerender": [{
+		"where": {"href_matches": "/*"},
+		"eagerness": "moderate"
+	}]
+}
+</script>
+</html>
