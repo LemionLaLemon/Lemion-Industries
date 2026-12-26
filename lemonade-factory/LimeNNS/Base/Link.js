@@ -1,3 +1,5 @@
+import { IdealContainer } from "../Equipment/IdealContainer.js";
+
 export class Link {
     gates = [];
     max_flow_kgs = 1;
@@ -14,14 +16,15 @@ export class Link {
     }
 
     _head() {
-        if (this.head_override.call()) {
-            return this.source.elevation - this.sink.elevation;
+        if (this.head_override) {
+            return this.head_override();
         }
+        return this.source.elevation - this.sink.elevation;
     }
 
     _gateFactor() {
-        f = 1.0
-        for (const gate of gates) {
+        let f = 1.0
+        for (const gate of this.gates) {
             if (typeof gate["getPosition"] === "function") {
                 f *= gate.getPosition()
             }
@@ -34,7 +37,7 @@ export class Link {
 
     _baseCapacity() {
         if (this.source instanceof IdealContainer || this.sink instanceof IdealContainer) {
-            dp = this.source.getPressure() - this.sink.getPressure();
+            const dp = this.source.getPressure() - this.sink.getPressure();
             if (dp <= 0) {
                 return 0;
             }
@@ -47,7 +50,7 @@ export class Link {
     }
 
     _capacity() {
-        f = this._gateFactor()
+        const f = this._gateFactor()
         if (f <= 0) {
             return 0
         }
@@ -55,28 +58,28 @@ export class Link {
     }
 
     step(dt) {
-        mass = this.source.total_mass()
+        const mass = this.source.total_mass()
         if (mass <= 0) {
             this.flow_kgs = 0
             return
         }
 
-        cap = this._capacity()
-        if (!cap >= 0) {
+        const cap = this._capacity()
+        if (!(cap > 0)) {
             this.flow_kgs = 0
             return
         }
 
-        avail = mass - this.keep_mass
-        if (!avail > 0){
+        const avail = mass - this.keep_mass
+        if (!(avail > 0)){
             this.flow_kgs = 0
             return
         }
 
-        amount = Math.min(cap * dt, avail)
-        fraction = amount / mass
-        for (const stuff of this.source.contents.keys()){
-            got = this.source.take(stuff, this.source.contents[stuff] * fraction)
+        const amount = Math.min(cap * dt, avail)
+        const fraction = amount / mass
+        for (const stuff of Object.keys(this.source.contents)){
+            const got = this.source.take(stuff, this.source.contents[stuff] * fraction)
             this.source.add(stuff, got - this.sink.add(stuff, got, this.source.temperature))
             this.flow_kgs = amount / dt
         }

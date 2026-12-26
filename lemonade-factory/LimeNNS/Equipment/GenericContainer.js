@@ -21,8 +21,8 @@ export class GenericContainer {
     }
 
     heat_capacity() {
-        cap = this.vessel_cap
-        for (const stuff of this.contents) {
+        let cap = this.vessel_cap
+        for (const stuff in this.contents) {
             cap += this.contents[stuff] * Common.Info[stuff].SpecificHeat;
         }
         return cap;
@@ -33,8 +33,8 @@ export class GenericContainer {
     }
 
     total_volume() {
-        vol = 0
-        for (const content of this.contents) {
+        let vol = 0
+        for (const content in this.contents) {
             vol += this.contents[content] / Common.Info[content].Density;
         }
         return vol;
@@ -49,8 +49,8 @@ export class GenericContainer {
     }
 
     total_mass() {
-        total = 0;
-        for (const content of this.contents) {
+        let total = 0;
+        for (const content in this.contents) {
             total += this.contents[content];
         }
         return total;
@@ -64,19 +64,19 @@ export class GenericContainer {
     }
 
     add(stuff, amount, temp = this.temperature) {
-        room = (this.volume - this.total_volume()) * Common.Info[stuff].Density
-        accepted = Math.min(amount, Math.max(room, 0))
-        old_cap = this.heat_capacity()
-        new_cap = accepted * Common.Info[stuff].SpecificHeat
+        const room = (this.volume - this.total_volume()) * Common.Info[stuff].Density
+        const accepted = Math.min(amount, Math.max(room, 0))
+        const old_cap = this.heat_capacity()
+        const new_cap = accepted * Common.Info[stuff].SpecificHeat
         if (old_cap + new_cap > 0) {
             this.temperature = (this.temperature * old_cap + temp * new_cap) / (old_cap + new_cap)
         } 
-        this.contents[stuff] = this.contents[stuff] ?? 0 + accepted
+        this.contents[stuff] = (this.contents[stuff] ?? 0) + accepted
         return accepted
     }
 
     take(stuff, amount) {
-        got = Math.min(amount, this.contents[stuff] ?? 0)
+        const got = Math.min(amount, this.contents[stuff] ?? 0)
         this.contents[stuff] = (this.contents[stuff] ?? 0) - got
         return got
     }

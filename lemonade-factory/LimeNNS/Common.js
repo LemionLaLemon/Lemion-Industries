@@ -10,7 +10,9 @@ const Materials = {
     O: "O",
     O2: "O2",
     N2: "N2",
-    Ar: "Ar"
+    Ar: "Ar",
+    Sugar: "Sugar",
+    LemonJuice: "LemonJuice"
 };
 
 const States = {
@@ -89,6 +91,16 @@ export class Common {
             SpecificHeat: 520.0,
             State: States.Gas,
         },
+        [Materials.Sugar]: {
+            Density: 1590,
+            SpecificHeat: 1240,
+            State: States.Solid | States.Liquid,
+        },
+        [Materials.LemonJuice]: {
+            Density: 1030,
+            SpecificHeat: 3900,
+            State: States.Liquid | States.Solid,
+        },
     };
 
     static R = 8.314462;
@@ -106,7 +118,7 @@ export class Common {
     static PowerFactor = 0.85;
 
     static Tsat(pressurePa) {
-        const p = clamp(pressurePa, 611.657, 22.064e6) / 1.0e6;
+        const p = Common.clamp(pressurePa, 611.657, 22.064e6) / 1.0e6;
         const b = Math.pow(p, 0.25);
         const E = b * b - 17.073846940092 * b + 14.91510861353
         const F = 1167.0521452767 * b * b + 12020.82470247 * b - 4823.2657361591;
@@ -117,30 +129,41 @@ export class Common {
     }
 
     static Psat(temperatureK) {
-        const tMin = Tsat(611.657);
-        const tMax = Tsat(22.064e6);
-        const t = clamp(temperatureK, tMin, tMax);
+        const tMin = Common.Tsat(611.657);
+        const tMax = Common.Tsat(22.064e6);
+        const t = Common.clamp(temperatureK, tMin, tMax);
         let lo = 611.657;
         let hi = 22.064e6;
         for (let i = 0; i < 64; i++) {
-            const mid = sqrt(lo * hi);
+            const mid = Math.sqrt(lo * hi);
             if (Common.Tsat(mid) < t) {
                 lo = mid;
             } else {
                 hi = mid;
             }
-            if (t <= tMin) {
-                return 611.657;
-            }
-            if (t >= tMax) {
-                return 22.064e6;
-            }
-            return Math.sqrt(lo * hi);
         }
+        if (t <= tMin) {
+            return 611.657;
+        }
+        if (t >= tMax) {
+            return 22.064e6;
+        }
+        return Math.sqrt(lo * hi);
     }
 
     static fposmod(x, y) {
         return ((x % y) + y) % y;
+    }
+
+    static clamp(value, min, max) {
+        return Math.min(Math.max(value, min), max);
+    }
+
+    static moveToward(from, to, delta) {
+        if (Math.abs(to - from) <= delta) {
+            return to;
+        }
+        return from + Math.sign(to - from) * delta;
     }
 
     static lerp(start, end, t) {

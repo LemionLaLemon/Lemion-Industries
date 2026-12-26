@@ -1,8 +1,8 @@
-import { GenericContainer } from "./GenericContainer"
-import { Units } from "../Units"
-import { Common } from "../Common"
+import { GenericContainer } from "./GenericContainer.js"
+import { Units } from "../Units.js"
+import { Common } from "../Common.js"
 
-class Lake extends GenericContainer {
+export class Lake extends GenericContainer {
     constructor() {
         super(0, Units.CtoK(22), 1.0e9, {[Common.Materials.Water]: 1.0e12});
     }

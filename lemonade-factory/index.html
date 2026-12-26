@@ -9,23 +9,34 @@
 	<link rel="preload" href="/static/VCR_OSD_MONO_1.001.ttf" as="font" type="font/ttf" crossorigin>
     <title>Lemion Industries > Lemonade Factory</title>
     <link rel="stylesheet" href="/index.css">
+    <link rel="stylesheet" href="lemonade-factory.css">
 </head>
 <body>
 	<script src="/components/navbar.js"></script>
 	<main>
-        
+        <div id="command">
+            <button id="commandstop" class="active">STOP</button>
+            <button id="commandstart">START</button>
+        </div>
+        <div id="factoryhmi"></div>
+        <div id="tooltip" hidden>
+            <span id="tooltiptext">This equipment is managed by your organization.</span>
+        </div>
 	</main>
     <dialog closedby="any" id="explanation" open>
         <h1>Things to know:</h1>
         <ul>
             <li>You are running your own unit of the Lemion Industries Lemonade Factory</li>
-            <li>Please maintain proper ratios or chemistry sampling will reject an entire batch :<<br>(1.5 Lemon Juice : 1 Sugar)</li>
+            <li>Green is stopped, red is running</li>
+            <li>Please maintain proper ratios or chemistry sampling will reject an entire batch :<<br>(5.55 Syrup : 1 Lemon Juice)</li>
             <li>You are contributing to the global production amount of lemonade</li>
             <li>You will not be paid for your work,<br>but you may put "Control Room Operator, Lemion Industries Lemonade Factory"<br>on your CV</li>
         </ul>
         <button command="close" commandfor="explanation">CLOSE</button>
     </dialog>
 </body>
+<script type="module" src="Factory.js"></script>
+<script type="module" src="HMI.js"></script>
 <script type="speculationrules">
 {
 	"prerender": [{

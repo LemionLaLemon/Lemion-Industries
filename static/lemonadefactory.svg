@@ -1,0 +1,584 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="Frame 143" clip-path="url(#clip0_1585_102)">
+<rect width="1920" height="1080" fill="black"/>
+<g id="AA018MIMIC">
+<use xlink:href="#stroke0_1585_102" fill="#00FF00"/>
+<mask id="stroke1_1585_102" fill="white">
+<use xlink:href="#stroke0_1585_102"/>
+</mask>
+<path d="M1102 205.422L1102 195.019L1106.41 195.019C1106.36 194.59 1106.34 194.153 1106.34 193.712C1106.34 187.244 1111.58 182.001 1118.05 182.001C1124.52 182.001 1129.76 187.245 1129.76 193.712C1129.76 200.179 1124.51 205.422 1118.05 205.422L1102 205.422Z" stroke-width="2" stroke="black" mask="url(#stroke1_1585_102)"/>
+</g>
+<rect id="Rectangle 2239" x="977" y="407" width="155" height="139" stroke-width="2" stroke="white"/>
+<rect id="Rectangle 2241" x="977" y="793" width="155" height="139" stroke-width="2" stroke="white"/>
+<path id="Vector 972" d="M93 189.5V190.5H172V189.5V188.5H93V189.5ZM181 189.5L171 183.726V195.274L181 189.5Z" fill="white"/>
+<path id="Vector 974" d="M93 282.5V283.5H172V282.5V281.5H93V282.5ZM181 282.5L171 276.726V288.274L181 282.5Z" fill="white"/>
+<path id="Vector 973" d="M209 182V183H310V182V181H209V182ZM319 182L309 176.226V187.774L319 182Z" fill="white"/>
+<path id="Vector 979" d="M501.5 223V224H553V223V222H501.5V223ZM562 223L552 217.226V228.774L562 223Z" fill="white"/>
+<path id="Vector 980" d="M589 223V224H640.5V223V222H589V223ZM649.5 223L639.5 217.226V228.774L649.5 223Z" fill="white"/>
+<path id="Vector 989" d="M1128 354V355H1195V354V353H1128V354ZM1204 354L1194 348.226V359.774L1204 354Z" fill="white"/>
+<path id="Vector 1015" d="M1220 347V348H1284V347V346H1220V347ZM1293 347L1283 341.226V352.774L1293 347Z" fill="white"/>
+<path id="Vector 991" d="M135 708V709H83.5V708V707H135V708ZM74.5 708L84.5 702.226V713.774L74.5 708Z" fill="white"/>
+<path id="Vector 1006" d="M135 900V901H83.5V900V899H135V900ZM74.5 900L84.5 894.226V905.774L74.5 900Z" fill="white"/>
+<path id="Vector 985" d="M1189 194V193H1139V194V195H1189V194ZM1130 194L1140 199.774V188.226L1130 194Z" fill="white"/>
+<path id="Vector 987" d="M1102.5 267V266H1060V267V268H1102.5V267ZM1051 267L1061 272.774V261.226L1051 267Z" fill="white"/>
+<path id="Vector 986" d="M1050 200V199H1049V200H1050ZM1050 267V268H1051V267H1050ZM1102 200V199H1050V200V201H1102V200ZM1050 200H1049V267H1050H1051V200H1050ZM1050 267V266H921V267V268H1050V267ZM912 267L922 272.774V261.226L912 267Z" fill="white"/>
+<path id="Vector 988" d="M991.5 314.5V313.5H992.5V314.5H991.5ZM991.5 354V355H990.5V354H991.5ZM912 314.5V313.5H991.5V314.5V315.5H912V314.5ZM991.5 314.5H992.5V354H991.5H990.5V314.5H991.5ZM991.5 354V353H1093V354V355H991.5V354ZM1102 354L1092 359.774V348.226L1102 354Z" fill="white"/>
+<path id="Vector 976" d="M453.5 182H454.5V181H453.5V182ZM342 182V183H453.5V182V181H342V182ZM453.5 182H452.5V195.5H453.5H454.5V182H453.5ZM453.5 204.5L459.274 194.5H447.726L453.5 204.5Z" fill="white"/>
+<path id="Vector 981" d="M453.5 398.5H454.5V399.5H453.5V398.5ZM344 398.5V397.5H453.5V398.5V399.5H344V398.5ZM453.5 398.5H452.5V380.001H453.5H454.5V398.5H453.5ZM335 398.5L345 392.726V404.274L335 398.5Z" fill="white"/>
+<path id="Vector 978" d="M453.5 260H452.5V289.5H453.5H454.5V260H453.5ZM453.5 249H454.5V241.5L453.5 241.5L452.5 241.5V249H453.5ZM453.5 298.5L459.274 288.5H447.726L453.5 298.5Z" fill="white"/>
+<path id="Vector 977" d="M433 274.5H434V275.5H433V274.5ZM345 274.5V273.5H433V274.5V275.5H345V274.5ZM433 274.5H432V269H433H434V274.5H433ZM433 260L438.774 270H427.226L433 260Z" fill="white"/>
+<path id="Vector 975" d="M209 275V276H310V275V274H209V275ZM319 275L309 269.226V280.774L319 275Z" fill="white"/>
+<path id="Vector 982" d="M335 446V447H430V446V445H335V446ZM439 446L429 440.226V451.774L439 446Z" fill="white"/>
+<path id="Vector 993" d="M404 714V715H309V714V713H404V714ZM300 714L310 708.226V719.774L300 714Z" fill="white"/>
+<path id="Vector 1007" d="M404 906V907H309V906V905H404V906ZM300 906L310 900.226V911.774L300 906Z" fill="white"/>
+<path id="Vector 995" d="M459 715V716H534V715V714H459V715ZM543 715L533 709.226V720.774L543 715Z" fill="white"/>
+<path id="Vector 1011" d="M459 906V907H534V906V905H459V906ZM543 906L533 900.226V911.774L543 906Z" fill="white"/>
+<path id="Vector 1004" d="M505.5 798H504.5V797H505.5V798ZM505.5 859H506.5V860H505.5V859ZM543 798V799H505.5V798V797H543V798ZM505.5 798H506.5V859H505.5H504.5V798H505.5ZM505.5 859V860H468V859V858H505.5V859ZM459 859L469 853.226V864.774L459 859Z" fill="white"/>
+<path id="Vector 996" d="M571 708V709H662V708V707H571V708ZM671 708L661 702.226V713.774L671 708Z" fill="white"/>
+<path id="Vector 1012" d="M570 907V908H661V907V906H570V907ZM670 907L660 901.226V912.774L670 907Z" fill="white"/>
+<path id="Vector 1013" d="M698 900V901H844V900V899H698V900ZM853 900L843 894.226V905.774L853 900Z" fill="white"/>
+<path id="Vector 1005" d="M671 805V806H580V805V804H671V805ZM571 805L581 799.226V810.774L571 805Z" fill="white"/>
+<path id="Vector 997" d="M697.5 708L697.5 709L846 709L846 708L846 707L697.5 707L697.5 708ZM855 708L845 702.227L845 713.774L855 708Z" fill="white"/>
+<path id="Vector 1003" d="M808.5 757L807.5 757L807.5 756L808.5 756L808.5 757ZM808.5 803.5L809.5 803.5L809.5 804.5L808.5 804.5L808.5 803.5ZM855 757V758L808.5 758L808.5 757L808.5 756L855 756V757ZM808.5 757L809.5 757L809.5 803.5L808.5 803.5L807.5 803.5L807.5 757L808.5 757ZM808.5 803.5L808.5 804.5L706 804.5L706 803.5L706 802.5L808.5 802.5L808.5 803.5ZM697 803.5L707 797.726L707 809.274L697 803.5Z" fill="white"/>
+<path id="Vector 999" d="M884 371L883 371L883 390L884 390L885 390L885 371L884 371ZM884 399L889.774 389L878.226 389L884 399Z" fill="white"/>
+<path id="Vector 1000" d="M891 468L890 468L890 486L891 486L892 486L892 468L891 468ZM891 495L896.774 485L885.226 485L891 495Z" fill="white"/>
+<path id="Vector 1001" d="M892 587L891 587L891 588L892 588L892 587ZM960.5 587L961.5 587L961.5 586L960.5 586L960.5 587ZM960.5 708L960.5 709L961.5 709L961.5 708L960.5 708ZM892 576L891 576L891 587L892 587L893 587L893 576L892 576ZM892 587L892 588L960.5 588L960.5 587L960.5 586L892 586L892 587ZM960.5 587L959.5 587L959.5 708L960.5 708L961.5 708L961.5 587L960.5 587ZM960.5 708L960.5 707L921 707L921 708L921 709L960.5 709L960.5 708ZM912 708L922 713.773L922 702.226L912 708Z" fill="white"/>
+<path id="Vector 994" d="M274 714V713H171V714V715H274V714ZM162 714L172 719.774V708.226L162 714Z" fill="white"/>
+<path id="Vector 1008" d="M274 906V905H171V906V907H274V906ZM162 906L172 911.774V900.226L162 906Z" fill="white"/>
+<path id="Vector 983" d="M466 439L466 440H553V439V438H466L466 439ZM562 439L552 433.226V444.774L562 439Z" fill="white"/>
+<path id="Vector 984" d="M652.5 439V440H653.5V439H652.5ZM652.5 261V260H651.5V261H652.5ZM587 439V440H652.5V439V438H587V439ZM652.5 439H653.5V261H652.5H651.5V439H652.5ZM652.5 261V262H846V261V260H652.5V261ZM855 261L845 255.226V266.774L855 261Z" fill="white"/>
+<text id="LEVEL m" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="19" y="221.273">LEVEL m</tspan></text>
+<text id="LEVEL m_2" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="261" y="473.273">LEVEL m</tspan></text>
+<text id="LEVEL m_3" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="835" y="972.273">LEVEL m</tspan></text>
+<text id="LEVEL m BRIX &#194;&#176;Bx ACID %" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="377" y="934.273">LEVEL m&#10;</tspan><tspan x="377" y="946.273">BRIX &#xb0;Bx&#10;</tspan><tspan x="377" y="958.273">ACID %</tspan></text>
+<text id="LEVEL m_4" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="385" y="742.273">LEVEL m</tspan></text>
+<text id="LEVEL m RATIO" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="838" y="359.273">LEVEL m&#10;</tspan><tspan x="838" y="371.273">RATIO </tspan></text>
+<text id="LEVEL m RATIO_2" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="838" y="803.273">LEVEL m&#10;</tspan><tspan x="838" y="815.273">RATIO </tspan></text>
+<text id="kg" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1190" y="221.273">kg</tspan></text>
+<text id="BB001LEVEL" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="75" y="221.273">00.00</tspan></text>
+<text id="BB002LEVEL" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="317" y="473.273">00.00</tspan></text>
+<text id="BB063LEVEL" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="891" y="972.273">00.00</tspan></text>
+<text id="BB057LEVEL" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="441" y="934.273">00.00</tspan></text>
+<text id="BB057BRIX" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="441" y="946.273">00.00</tspan></text>
+<text id="BB057ACID" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="441" y="958.273">00.00</tspan></text>
+<text id="BB013LEVEL" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="441" y="742.273">00.00</tspan></text>
+<text id="BB016LEVEL" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="894" y="359.273">00.00</tspan></text>
+<text id="BB031LEVEL" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="894" y="803.273">00.00</tspan></text>
+<text id="BB016RATIO" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="894" y="371.273">0:0</tspan></text>
+<text id="BB031RATIO" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="894" y="815.273">0:0</tspan></text>
+<text id="BB017LEVEL" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1210" y="221.273">00.00</tspan></text>
+<text id="AP004RPM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="191" y="216.273">00.00</tspan></text>
+<text id="AP008RPM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="191" y="309.273">00.00</tspan></text>
+<text id="AP016RPM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="449" y="473.273">00.00</tspan></text>
+<text id="AP036RPM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="553" y="742.273">00.00</tspan></text>
+<text id="AP064RPM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="680" y="934.273">00.00</tspan></text>
+<text id="AP055RPM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="553" y="832.273">00.00</tspan></text>
+<text id="AN019RPM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1112.5" y="301.273">00.00</tspan></text>
+<text id="AP049RPM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1214" y="381.273">00.00</tspan></text>
+<text id="AP032RPM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="880" y="467.273">00.00</tspan></text>
+<text id="AP043RPM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="144.5" y="742.273">00.00</tspan></text>
+<text id="AP065RPM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="144.5" y="934.273">00.00</tspan></text>
+<text id="AA018RPM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1112" y="221.273">00.00</tspan></text>
+<text id="AM018RPM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="879" y="223.273">00.00</tspan></text>
+<text id="AM033RPM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="879" y="667.273">00.00</tspan></text>
+<text id="SUGARFLOW" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="981" y="281.273">00.00</tspan></text>
+<text id="FILTEREDWATERFLOW" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="759" y="277.273">00.00</tspan></text>
+<text id="SYRUPFLOW" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1007" y="651.273">00.00</tspan></text>
+<text id="LEMONJUICEFLOW" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="778" y="724.273">00.00</tspan></text>
+<text id="SUGARMBAR" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="981" y="293.273">00.00</tspan></text>
+<text id="AT003BAR" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="454" y="259.273">0.00</tspan></text>
+<text id="AA005DEM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="332" y="210.273">0.00</tspan></text>
+<text id="AA007DEM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="453" y="366.273">0.00</tspan></text>
+<text id="AA012DEM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="892" y="563.273">0.00</tspan></text>
+<text id="AA012ACT" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="892" y="575.273">0.00</tspan></text>
+<text id="AA009DEM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="335" y="303.273">0.00</tspan></text>
+<text id="AA008DEM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="575" y="467.273">0.00</tspan></text>
+<text id="AA014DEM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1115" y="382.273">0.00</tspan></text>
+<text id="AA010DEM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="684" y="736.273">0.00</tspan></text>
+<text id="AA017DEM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="557" y="934.273">0.00</tspan></text>
+<text id="AA015DEM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="684" y="831.273">0.00</tspan></text>
+<text id="AA013DEM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="287" y="742.273">0.00</tspan></text>
+<text id="AA016DEM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="287" y="934.273">0.00</tspan></text>
+<text id="AA011DEM" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="579" y="252.273">0.00</tspan></text>
+<text id="AA005ACT" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="332" y="222.273">0.00</tspan></text>
+<text id="AA007ACT" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="453" y="378.273">0.00</tspan></text>
+<text id="AA009ACT" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="335" y="315.273">0.00</tspan></text>
+<text id="AA008ACT" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="575" y="479.273">0.00</tspan></text>
+<text id="AA014ACT" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1115" y="394.273">0.00</tspan></text>
+<text id="AA010ACT" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="684" y="748.273">0.00</tspan></text>
+<text id="AA017ACT" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="557" y="946.273">0.00</tspan></text>
+<text id="AA015ACT" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="684" y="843.273">0.00</tspan></text>
+<text id="AA013ACT" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="287" y="754.273">0.00</tspan></text>
+<text id="AA016ACT" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="287" y="946.273">0.00</tspan></text>
+<text id="AA011ACT" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="579" y="264.273">0.00</tspan></text>
+<text id="WATER TANK 10LAA10BB001" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="29.8438" y="119.273">WATER TANK&#10;</tspan><tspan x="22.8125" y="131.273">10LAA10BB001</tspan></text>
+<text id="FILTERED WATER TANK 10LAA10BB002" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="240.203" y="371.273">FILTERED WATER TANK&#10;</tspan><tspan x="264.812" y="383.273">10LAA10BB002</tspan></text>
+<text id="LEMONADE STORAGE 10LAA10BB063" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="825.75" y="869.273">LEMONADE STORAGE&#10;</tspan><tspan x="839.812" y="881.273">10LAA10BB063</tspan></text>
+<text id="LEMON JUICE TANK 10LAA10BB013" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="374.75" y="640.273">LEMON JUICE TANK&#10;</tspan><tspan x="388.812" y="652.273">10LAA10BB013</tspan></text>
+<text id="SAMPLING TANK 10LAA10BB057" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="385.297" y="832.273">SAMPLING TANK&#10;</tspan><tspan x="388.812" y="844.273">10LAA10BB057</tspan></text>
+<text id="SYRUP TANK 10LAA10BB016" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="848.844" y="331.273">SYRUP TANK&#10;</tspan><tspan x="841.812" y="343.273">10LAA10BB016</tspan></text>
+<text id="BLENDING TANK 10LAA10BB031" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="838.297" y="775.273">BLENDING TANK&#10;</tspan><tspan x="841.812" y="787.273">10LAA10BB031</tspan></text>
+<text id="MIXER 10LAA10AM018" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="866.422" y="196.273">MIXER&#10;</tspan><tspan x="841.812" y="208.273">10LAA10AM018</tspan></text>
+<text id="BLENDER 10LAA10AM033" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="859.391" y="640.273">BLENDER&#10;</tspan><tspan x="841.812" y="652.273">10LAA10AM033</tspan></text>
+<text id="SUGAR SILO 10LAA10BB017" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1182.84" y="119.273">SUGAR SILO&#10;</tspan><tspan x="1175.81" y="131.273">10LAA10BB017</tspan></text>
+<g id="Ellipse 568">
+<path d="M36 146.291C36 142.294 48.7599 135 64.5 135C80.2401 135 93 142.294 93 146.291V206H36V146.291Z" fill="white"/>
+<mask id="stroke2_1585_102" fill="white">
+<path d="M36 146.291C36 142.294 48.7599 135 64.5 135C80.2401 135 93 142.294 93 146.291V206H36V146.291Z"/>
+</mask>
+<path d="M93 146.291C93 142.294 80.2401 135 64.5 135C48.7599 135 36 142.294 36 146.291V206H93V146.291Z" stroke-width="2" stroke="black" mask="url(#stroke2_1585_102)"/>
+</g>
+<g id="Ellipse 569">
+<path d="M278 398.291C278 394.294 290.76 387 306.5 387C322.24 387 335 394.294 335 398.291V458H278V398.291Z" fill="white"/>
+<mask id="stroke3_1585_102" fill="white">
+<path d="M278 398.291C278 394.294 290.76 387 306.5 387C322.24 387 335 394.294 335 398.291V458H278V398.291Z"/>
+</mask>
+<path d="M335 398.291C335 394.294 322.24 387 306.5 387C290.76 387 278 394.294 278 398.291V458H335V398.291Z" stroke-width="2" stroke="black" mask="url(#stroke3_1585_102)"/>
+</g>
+<g id="Ellipse 574">
+<path d="M853 896.291C853 892.294 865.76 885 881.5 885C897.24 885 910 892.294 910 896.291V956H853V896.291Z" fill="white"/>
+<mask id="stroke4_1585_102" fill="white">
+<path d="M853 896.291C853 892.294 865.76 885 881.5 885C897.24 885 910 892.294 910 896.291V956H853V896.291Z"/>
+</mask>
+<path d="M910 896.291C910 892.294 897.24 885 881.5 885C865.76 885 853 892.294 853 896.291V956H910V896.291Z" stroke-width="2" stroke="black" mask="url(#stroke4_1585_102)"/>
+</g>
+<g id="Ellipse 571">
+<path d="M402 667.291C402 663.294 414.76 656 430.5 656C446.24 656 459 663.294 459 667.291V727H402V667.291Z" fill="white"/>
+<mask id="stroke5_1585_102" fill="white">
+<path d="M402 667.291C402 663.294 414.76 656 430.5 656C446.24 656 459 663.294 459 667.291V727H402V667.291Z"/>
+</mask>
+<path d="M459 667.291C459 663.294 446.24 656 430.5 656C414.76 656 402 663.294 402 667.291V727H459V667.291Z" stroke-width="2" stroke="black" mask="url(#stroke5_1585_102)"/>
+</g>
+<g id="Ellipse 573">
+<path d="M402 859.291C402 855.294 414.76 848 430.5 848C446.24 848 459 855.294 459 859.291V919H402V859.291Z" fill="white"/>
+<mask id="stroke6_1585_102" fill="white">
+<path d="M402 859.291C402 855.294 414.76 848 430.5 848C446.24 848 459 855.294 459 859.291V919H402V859.291Z"/>
+</mask>
+<path d="M459 859.291C459 855.294 446.24 848 430.5 848C414.76 848 402 855.294 402 859.291V919H459V859.291Z" stroke-width="2" stroke="black" mask="url(#stroke6_1585_102)"/>
+</g>
+<g id="Ellipse 570">
+<path d="M855 259.291C855 255.294 867.76 248 883.5 248C899.24 248 912 255.294 912 259.291V319H855V259.291Z" fill="white"/>
+<mask id="stroke7_1585_102" fill="white">
+<path d="M855 259.291C855 255.294 867.76 248 883.5 248C899.24 248 912 255.294 912 259.291V319H855V259.291Z"/>
+</mask>
+<path d="M912 259.291C912 255.294 899.24 248 883.5 248C867.76 248 855 255.294 855 259.291V319H912V259.291Z" stroke-width="2" stroke="black" mask="url(#stroke7_1585_102)"/>
+</g>
+<g id="Ellipse 572">
+<path d="M855 703.291C855 699.294 867.76 692 883.5 692C899.24 692 912 699.294 912 703.291V763H855V703.291Z" fill="white"/>
+<mask id="stroke8_1585_102" fill="white">
+<path d="M855 703.291C855 699.294 867.76 692 883.5 692C899.24 692 912 699.294 912 703.291V763H855V703.291Z"/>
+</mask>
+<path d="M912 703.291C912 699.294 899.24 692 883.5 692C867.76 692 855 699.294 855 703.291V763H912V703.291Z" stroke-width="2" stroke="black" mask="url(#stroke8_1585_102)"/>
+</g>
+<rect id="Rectangle 2167" x="81" y="146" width="7" height="56" fill="black"/>
+<rect id="BB001MIMIC" x="82" y="147" width="5" height="54" fill="#00FF00"/>
+<rect id="Rectangle 2168" x="323" y="398" width="7" height="56" fill="black"/>
+<rect id="Rectangle 2244" x="898" y="896" width="7" height="56" fill="black"/>
+<rect id="Rectangle 2240" x="447" y="667" width="7" height="56" fill="black"/>
+<rect id="Rectangle 2243" x="447" y="859" width="7" height="56" fill="black"/>
+<rect id="Rectangle 2169" x="900" y="259" width="7" height="56" fill="black"/>
+<rect id="Rectangle 2242" x="900" y="702" width="7" height="56" fill="black"/>
+<text id="rpm" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="163" y="216.273">rpm</tspan></text>
+<text id="rpm_2" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="163" y="309.273">rpm</tspan></text>
+<text id="rpm_3" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="421" y="473.273">rpm</tspan></text>
+<text id="rpm_4" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="525" y="742.273">rpm</tspan></text>
+<text id="rpm_5" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="652" y="934.273">rpm</tspan></text>
+<text id="rpm_6" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="525" y="832.273">rpm</tspan></text>
+<text id="rpm_7" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1084.5" y="301.273">rpm</tspan></text>
+<text id="rpm_8" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1186" y="381.273">rpm</tspan></text>
+<text id="rpm_9" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="852" y="467.273">rpm</tspan></text>
+<text id="rpm_10" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="116.5" y="742.273">rpm</tspan></text>
+<text id="rpm_11" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="116.5" y="934.273">rpm</tspan></text>
+<text id="rpm_12" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1084" y="221.273">rpm</tspan></text>
+<text id="rpm_13" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="851" y="223.273">rpm</tspan></text>
+<text id="rpm_14" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="851" y="667.273">rpm</tspan></text>
+<text id="kg/s mbar" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="945" y="281.273">kg/s&#10;</tspan><tspan x="945" y="293.273">mbar</tspan></text>
+<text id="kg/s" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="723" y="277.273">kg/s</tspan></text>
+<text id="kg/s_2" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="971" y="651.273">kg/s</tspan></text>
+<text id="kg/s_3" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="742" y="724.273">kg/s</tspan></text>
+<text id="bar" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="425" y="259.273">bar</tspan></text>
+<text id="DEM% ACT%" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="296" y="210.273">DEM%&#10;</tspan><tspan x="296" y="222.273">ACT%</tspan></text>
+<text id="DEM% ACT%_2" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="417" y="366.273">DEM%&#10;</tspan><tspan x="417" y="378.273">ACT%</tspan></text>
+<text id="DEM% ACT%_3" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="856" y="563.273">DEM%&#10;</tspan><tspan x="856" y="575.273">ACT%</tspan></text>
+<text id="DEM% ACT%_4" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="299" y="303.273">DEM%&#10;</tspan><tspan x="299" y="315.273">ACT%</tspan></text>
+<text id="DEM% ACT%_5" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="539" y="467.273">DEM%&#10;</tspan><tspan x="539" y="479.273">ACT%</tspan></text>
+<text id="DEM% ACT%_6" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1079" y="382.273">DEM%&#10;</tspan><tspan x="1079" y="394.273">ACT%</tspan></text>
+<text id="DEM% ACT%_7" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="648" y="736.273">DEM%&#10;</tspan><tspan x="648" y="748.273">ACT%</tspan></text>
+<text id="DEM% ACT%_8" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="521" y="934.273">DEM%&#10;</tspan><tspan x="521" y="946.273">ACT%</tspan></text>
+<text id="DEM% ACT%_9" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="648" y="831.273">DEM%&#10;</tspan><tspan x="648" y="843.273">ACT%</tspan></text>
+<text id="DEM% ACT%_10" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="251" y="742.273">DEM%&#10;</tspan><tspan x="251" y="754.273">ACT%</tspan></text>
+<text id="DEM% ACT%_11" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="251" y="934.273">DEM%&#10;</tspan><tspan x="251" y="946.273">ACT%</tspan></text>
+<text id="DEM% ACT%_12" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="543" y="252.273">DEM%&#10;</tspan><tspan x="543" y="264.273">ACT%</tspan></text>
+<text id="SOURCE PUMP 10LAA10AP004" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="156.328" y="159.273">SOURCE PUMP&#10;</tspan><tspan x="152.812" y="171.273">10LAA10AP004</tspan></text>
+<text id="FILTER FLUSH PUMP 10LAA10AP008" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="135.234" y="252.273">FILTER FLUSH PUMP&#10;</tspan><tspan x="152.812" y="264.273">10LAA10AP008</tspan></text>
+<text id="FEED PUMP 10LAA10AP016" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="421.359" y="416.273">FEED PUMP&#10;</tspan><tspan x="410.812" y="428.273">10LAA10AP016</tspan></text>
+<text id="FEED PUMP 10LAA10AP036" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="525.359" y="685.273">FEED PUMP&#10;</tspan><tspan x="514.812" y="697.273">10LAA10AP036</tspan></text>
+<text id="FEED PUMP 10LAA10AP064" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="652.359" y="877.273">FEED PUMP&#10;</tspan><tspan x="641.812" y="889.273">10LAA10AP064</tspan></text>
+<text id="FEED PUMP 10LAA10AP055" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="525.359" y="775.273">FEED PUMP&#10;</tspan><tspan x="514.812" y="787.273">10LAA10AP055</tspan></text>
+<text id="BLOWER 10LAA10AN019" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1095.41" y="244.273">BLOWER&#10;</tspan><tspan x="1074.31" y="256.273">10LAA10AN019</tspan></text>
+<text id="DRAIN PUMP 10LAA10AP049" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1182.84" y="324.273">DRAIN PUMP&#10;</tspan><tspan x="1175.81" y="336.273">10LAA10AP049</tspan></text>
+<text id="FEED PUMP 10LAA10AP032" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="852.359" y="410.273">FEED PUMP&#10;</tspan><tspan x="841.812" y="422.273">10LAA10AP032</tspan></text>
+<text id="DRAIN PUMP 10LAA10AP043" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="113.344" y="685.273">DRAIN PUMP&#10;</tspan><tspan x="106.312" y="697.273">10LAA10AP043</tspan></text>
+<text id="DRAIN PUMP 10LAA10AP065" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="113.344" y="877.273">DRAIN PUMP&#10;</tspan><tspan x="106.312" y="889.273">10LAA10AP065</tspan></text>
+<text id="BATCH # RATIO MAX FLOW" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="988" y="512.273">BATCH #&#10;</tspan><tspan x="988" y="524.273">RATIO&#10;</tspan><tspan x="988" y="536.273">MAX FLOW</tspan></text>
+<text id="BATCH # RATIO MAX FLOW_2" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="988" y="898.273">BATCH #&#10;</tspan><tspan x="988" y="910.273">RATIO&#10;</tspan><tspan x="988" y="922.273">MAX FLOW</tspan></text>
+<text id="SUGARBATCHNUMBER" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1052" y="512.273">0</tspan></text>
+<text id="LEMONADEBATCHNUMBER" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1052" y="898.273">0</tspan></text>
+<text id="SUGARBATCHRATIO" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1052" y="524.273">1.5:1</tspan></text>
+<text id="LEMONADEBATCHRATIO" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1052" y="910.273">1.5:1</tspan></text>
+<text id="SUGARBATCHMAXFLOW" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1052" y="536.273">1.0</tspan></text>
+<text id="LEMONADEBATCHMAXFLOW" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1052" y="922.273">1.0</tspan></text>
+<text id="ROTARY VALVE 10LAA10AA018" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1073.81" y="164.273">ROTARY VALVE&#10;</tspan><tspan x="1073.81" y="176.273">10LAA10AA018</tspan></text>
+<text id="ISOLATION VALVE 10LAA10AA009" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="279.266" y="246.273">ISOLATION VALVE&#10;</tspan><tspan x="289.812" y="258.273">10LAA10AA009</tspan></text>
+<text id="ISOLATION VALVE 10LAA10AA011" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="522.266" y="195.273">ISOLATION VALVE&#10;</tspan><tspan x="532.812" y="207.273">10LAA10AA011</tspan></text>
+<text id="ISOLATION VALVE 10LAA10AA008" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="522.266" y="410.273">ISOLATION VALVE&#10;</tspan><tspan x="532.812" y="422.273">10LAA10AA008</tspan></text>
+<text id="ISOLATION VALVE 10LAA10AA014" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1062.27" y="325.273">ISOLATION VALVE&#10;</tspan><tspan x="1072.81" y="337.273">10LAA10AA014</tspan></text>
+<text id="ISOLATION VALVE 10LAA10AA010" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="631.266" y="679.273">ISOLATION VALVE&#10;</tspan><tspan x="641.812" y="691.273">10LAA10AA010</tspan></text>
+<text id="ISOLATION VALVE 10LAA10AA017" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="504.266" y="877.273">ISOLATION VALVE&#10;</tspan><tspan x="514.812" y="889.273">10LAA10AA017</tspan></text>
+<text id="ISOLATION VALVE 10LAA10AA015" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="631.266" y="774.273">ISOLATION VALVE&#10;</tspan><tspan x="641.812" y="786.273">10LAA10AA015</tspan></text>
+<text id="ISOLATION VALVE 10LAA10AA013" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="234.266" y="685.273">ISOLATION VALVE&#10;</tspan><tspan x="244.812" y="697.273">10LAA10AA013</tspan></text>
+<text id="ISOLATION VALVE 10LAA10AA016" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="234.266" y="877.273">ISOLATION VALVE&#10;</tspan><tspan x="244.812" y="889.273">10LAA10AA016</tspan></text>
+<text id="ISOLATION VALVE 10LAA10AA005" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="279.266" y="153.273">ISOLATION VALVE&#10;</tspan><tspan x="289.812" y="165.273">10LAA10AA005</tspan></text>
+<text id="ISOLATION VALVE 10LAA10AA007" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="400.266" y="309.273">ISOLATION VALVE&#10;</tspan><tspan x="410.812" y="321.273">10LAA10AA007</tspan></text>
+<text id="ISOLATION VALVE 10LAA10AA012" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="839.266" y="506.273">ISOLATION VALVE&#10;</tspan><tspan x="849.812" y="518.273">10LAA10AA012</tspan></text>
+<text id="SERVICE WATER" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="30.8906" y="281.273">SERVICE&#10;</tspan><tspan x="37.9219" y="293.273">WATER</tspan></text>
+<text id="EFFLUENT HANDLING" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="652.375" y="223.273">EFFLUENT&#10;</tspan><tspan x="652.375" y="235.273">HANDLING</tspan></text>
+<text id="EFFLUENT HANDLING_2" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1295.38" y="347.273">EFFLUENT&#10;</tspan><tspan x="1295.38" y="359.273">HANDLING</tspan></text>
+<text id="EFFLUENT HANDLING_3" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="15.375" y="708.273">EFFLUENT&#10;</tspan><tspan x="15.375" y="720.273">HANDLING</tspan></text>
+<text id="EFFLUENT HANDLING_4" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="15.375" y="900.273">EFFLUENT&#10;</tspan><tspan x="15.375" y="912.273">HANDLING</tspan></text>
+<path id="Vector 665" d="M84 286L84 279L90 282.5L84 286Z" fill="white" stroke-width="3" stroke="white"/>
+<g id="AA009MIMIC">
+<use xlink:href="#stroke9_1585_102" fill="#00FF00"/>
+<mask id="stroke10_1585_102" maskUnits="userSpaceOnUse" x="319" y="263" width="26" height="25" fill="black">
+<rect fill="white" x="319" y="263" width="26" height="25"/>
+<use xlink:href="#stroke9_1585_102"/>
+</mask>
+<path d="M344 284.909L344 266.091L332.774 274.455L332.774 264L331.225 264L331.225 274.454L320 266.091L320 284.909L331.225 276.545L331.225 287L332.774 287L332.774 276.545L344 284.909Z" stroke-width="2" stroke="black" mask="url(#stroke10_1585_102)"/>
+</g>
+<g id="AA007MIMIC">
+<use xlink:href="#stroke11_1585_102" fill="#00FF00"/>
+<mask id="stroke12_1585_102" maskUnits="userSpaceOnUse" x="440" y="328" width="25" height="26" fill="black">
+<rect fill="white" x="440" y="328" width="25" height="26"/>
+<use xlink:href="#stroke11_1585_102"/>
+</mask>
+<path d="M443.091 353L461.909 353L453.545 341.774L464 341.774L464 340.225L453.546 340.225L461.909 329L443.091 329L451.455 340.225L441 340.225L441 341.774L451.455 341.774L443.091 353Z" stroke-width="2" stroke="black" mask="url(#stroke12_1585_102)"/>
+</g>
+<g id="AA012MIMIC">
+<use xlink:href="#stroke13_1585_102" fill="#00FF00"/>
+<mask id="stroke14_1585_102" maskUnits="userSpaceOnUse" x="879" y="525" width="25" height="26" fill="black">
+<rect fill="white" x="879" y="525" width="25" height="26"/>
+<use xlink:href="#stroke13_1585_102"/>
+</mask>
+<path d="M882.091 550L900.909 550L892.545 538.774L903 538.774L903 537.225L892.546 537.225L900.909 526L882.091 526L890.455 537.225L880 537.225L880 538.774L890.455 538.774L882.091 550Z" stroke-width="2" stroke="black" mask="url(#stroke14_1585_102)"/>
+</g>
+<g id="AA011MIMIC">
+<use xlink:href="#stroke15_1585_102" fill="#00FF00"/>
+<mask id="stroke16_1585_102" maskUnits="userSpaceOnUse" x="562" y="212" width="26" height="25" fill="black">
+<rect fill="white" x="562" y="212" width="26" height="25"/>
+<use xlink:href="#stroke15_1585_102"/>
+</mask>
+<path d="M587 233.909L587 215.091L575.774 223.455L575.774 213L574.225 213L574.225 223.454L563 215.091L563 233.909L574.225 225.545L574.225 236L575.774 236L575.774 225.545L587 233.909Z" stroke-width="2" stroke="black" mask="url(#stroke16_1585_102)"/>
+</g>
+<g id="AA008MIMIC">
+<use xlink:href="#stroke17_1585_102" fill="#00FF00"/>
+<mask id="stroke18_1585_102" maskUnits="userSpaceOnUse" x="562" y="427" width="26" height="25" fill="black">
+<rect fill="white" x="562" y="427" width="26" height="25"/>
+<use xlink:href="#stroke17_1585_102"/>
+</mask>
+<path d="M587 448.909L587 430.091L575.774 438.455L575.774 428L574.225 428L574.225 438.454L563 430.091L563 448.909L574.225 440.545L574.225 451L575.774 451L575.774 440.545L587 448.909Z" stroke-width="2" stroke="black" mask="url(#stroke18_1585_102)"/>
+</g>
+<g id="AA014MIMIC">
+<use xlink:href="#stroke19_1585_102" fill="#00FF00"/>
+<mask id="stroke20_1585_102" maskUnits="userSpaceOnUse" x="1102" y="342" width="26" height="25" fill="black">
+<rect fill="white" x="1102" y="342" width="26" height="25"/>
+<use xlink:href="#stroke19_1585_102"/>
+</mask>
+<path d="M1127 363.909L1127 345.091L1115.77 353.455L1115.77 343L1114.23 343L1114.23 353.454L1103 345.091L1103 363.909L1114.23 355.545L1114.23 366L1115.77 366L1115.77 355.545L1127 363.909Z" stroke-width="2" stroke="black" mask="url(#stroke20_1585_102)"/>
+</g>
+<g id="AA010MIMIC">
+<use xlink:href="#stroke21_1585_102" fill="#00FF00"/>
+<mask id="stroke22_1585_102" maskUnits="userSpaceOnUse" x="671" y="696" width="26" height="25" fill="black">
+<rect fill="white" x="671" y="696" width="26" height="25"/>
+<use xlink:href="#stroke21_1585_102"/>
+</mask>
+<path d="M696 717.909L696 699.091L684.774 707.455L684.774 697L683.225 697L683.225 707.454L672 699.091L672 717.909L683.225 709.545L683.225 720L684.774 720L684.774 709.545L696 717.909Z" stroke-width="2" stroke="black" mask="url(#stroke22_1585_102)"/>
+</g>
+<g id="AA017MIMIC">
+<use xlink:href="#stroke23_1585_102" fill="#00FF00"/>
+<mask id="stroke24_1585_102" maskUnits="userSpaceOnUse" x="544" y="894" width="26" height="25" fill="black">
+<rect fill="white" x="544" y="894" width="26" height="25"/>
+<use xlink:href="#stroke23_1585_102"/>
+</mask>
+<path d="M569 915.909L569 897.091L557.774 905.455L557.774 895L556.225 895L556.225 905.454L545 897.091L545 915.909L556.225 907.545L556.225 918L557.774 918L557.774 907.545L569 915.909Z" stroke-width="2" stroke="black" mask="url(#stroke24_1585_102)"/>
+</g>
+<g id="AA015MIMIC">
+<use xlink:href="#stroke25_1585_102" fill="#00FF00"/>
+<mask id="stroke26_1585_102" maskUnits="userSpaceOnUse" x="671" y="791" width="26" height="25" fill="black">
+<rect fill="white" x="671" y="791" width="26" height="25"/>
+<use xlink:href="#stroke25_1585_102"/>
+</mask>
+<path d="M696 812.909L696 794.091L684.774 802.455L684.774 792L683.225 792L683.225 802.454L672 794.091L672 812.909L683.225 804.545L683.225 815L684.774 815L684.774 804.545L696 812.909Z" stroke-width="2" stroke="black" mask="url(#stroke26_1585_102)"/>
+</g>
+<g id="AA013MIMIC">
+<use xlink:href="#stroke27_1585_102" fill="#00FF00"/>
+<mask id="stroke28_1585_102" maskUnits="userSpaceOnUse" x="274" y="702" width="26" height="25" fill="black">
+<rect fill="white" x="274" y="702" width="26" height="25"/>
+<use xlink:href="#stroke27_1585_102"/>
+</mask>
+<path d="M299 723.909L299 705.091L287.774 713.455L287.774 703L286.225 703L286.225 713.454L275 705.091L275 723.909L286.225 715.545L286.225 726L287.774 726L287.774 715.545L299 723.909Z" stroke-width="2" stroke="black" mask="url(#stroke28_1585_102)"/>
+</g>
+<g id="AA016MIMIC">
+<use xlink:href="#stroke29_1585_102" fill="#00FF00"/>
+<mask id="stroke30_1585_102" maskUnits="userSpaceOnUse" x="274" y="894" width="26" height="25" fill="black">
+<rect fill="white" x="274" y="894" width="26" height="25"/>
+<use xlink:href="#stroke29_1585_102"/>
+</mask>
+<path d="M299 915.909L299 897.091L287.774 905.455L287.774 895L286.225 895L286.225 905.454L275 897.091L275 915.909L286.225 907.545L286.225 918L287.774 918L287.774 907.545L299 915.909Z" stroke-width="2" stroke="black" mask="url(#stroke30_1585_102)"/>
+</g>
+<g id="AA005MIMIC">
+<use xlink:href="#stroke31_1585_102" fill="#00FF00"/>
+<mask id="stroke32_1585_102" maskUnits="userSpaceOnUse" x="319" y="170" width="26" height="25" fill="black">
+<rect fill="white" x="319" y="170" width="26" height="25"/>
+<use xlink:href="#stroke31_1585_102"/>
+</mask>
+<path d="M344 191.909L344 173.091L332.774 181.455L332.774 171L331.225 171L331.225 181.454L320 173.091L320 191.909L331.225 183.545L331.225 194L332.774 194L332.774 183.545L344 191.909Z" stroke-width="2" stroke="black" mask="url(#stroke32_1585_102)"/>
+</g>
+<g id="AP004MIMIC">
+<use xlink:href="#stroke33_1585_102" fill="#00FF00"/>
+<mask id="stroke34_1585_102" fill="white">
+<use xlink:href="#stroke33_1585_102"/>
+</mask>
+<path d="M208.758 177L208.758 187.403L204.349 187.403C204.396 187.832 204.421 188.268 204.421 188.71C204.421 195.177 199.178 200.421 192.711 200.421C186.243 200.421 181 195.177 181 188.71C181 182.243 186.244 177 192.711 177L208.758 177Z" stroke-width="2" stroke="black" mask="url(#stroke34_1585_102)"/>
+</g>
+<g id="AP008MIMIC">
+<use xlink:href="#stroke35_1585_102" fill="#00FF00"/>
+<mask id="stroke36_1585_102" fill="white">
+<use xlink:href="#stroke35_1585_102"/>
+</mask>
+<path d="M208.758 270L208.758 280.403L204.349 280.403C204.396 280.832 204.421 281.268 204.421 281.71C204.421 288.177 199.178 293.421 192.711 293.421C186.243 293.421 181 288.177 181 281.71C181 275.243 186.244 270 192.711 270L208.758 270Z" stroke-width="2" stroke="black" mask="url(#stroke36_1585_102)"/>
+</g>
+<g id="AP016MIMIC">
+<use xlink:href="#stroke37_1585_102" fill="#00FF00"/>
+<mask id="stroke38_1585_102" fill="white">
+<use xlink:href="#stroke37_1585_102"/>
+</mask>
+<path d="M466.758 434L466.758 444.403L462.349 444.403C462.396 444.832 462.421 445.268 462.421 445.71C462.421 452.177 457.178 457.421 450.711 457.421C444.243 457.421 439 452.177 439 445.71C439 439.243 444.244 434 450.711 434L466.758 434Z" stroke-width="2" stroke="black" mask="url(#stroke38_1585_102)"/>
+</g>
+<g id="AP036MIMIC">
+<use xlink:href="#stroke39_1585_102" fill="#00FF00"/>
+<mask id="stroke40_1585_102" fill="white">
+<use xlink:href="#stroke39_1585_102"/>
+</mask>
+<path d="M570.758 703L570.758 713.403L566.349 713.403C566.396 713.832 566.421 714.268 566.421 714.71C566.421 721.177 561.178 726.421 554.711 726.421C548.243 726.421 543 721.177 543 714.71C543 708.243 548.244 703 554.711 703L570.758 703Z" stroke-width="2" stroke="black" mask="url(#stroke40_1585_102)"/>
+</g>
+<g id="AP064MIMIC">
+<use xlink:href="#stroke41_1585_102" fill="#00FF00"/>
+<mask id="stroke42_1585_102" fill="white">
+<use xlink:href="#stroke41_1585_102"/>
+</mask>
+<path d="M697.758 895L697.758 905.403L693.349 905.403C693.396 905.832 693.421 906.268 693.421 906.71C693.421 913.177 688.178 918.421 681.711 918.421C675.243 918.421 670 913.177 670 906.71C670 900.243 675.244 895 681.711 895L697.758 895Z" stroke-width="2" stroke="black" mask="url(#stroke42_1585_102)"/>
+</g>
+<g id="AP055MIMIC">
+<use xlink:href="#stroke43_1585_102" fill="#00FF00"/>
+<mask id="stroke44_1585_102" fill="white">
+<use xlink:href="#stroke43_1585_102"/>
+</mask>
+<path d="M543 793L543 803.403L547.409 803.403C547.362 803.832 547.337 804.268 547.337 804.71C547.337 811.177 552.58 816.421 559.047 816.421C565.514 816.421 570.758 811.177 570.758 804.71C570.758 798.243 565.514 793 559.047 793L543 793Z" stroke-width="2" stroke="black" mask="url(#stroke44_1585_102)"/>
+</g>
+<g id="AN019MIMIC">
+<use xlink:href="#stroke45_1585_102" fill="#00FF00"/>
+<mask id="stroke46_1585_102" fill="white">
+<use xlink:href="#stroke45_1585_102"/>
+</mask>
+<path d="M1102.5 262L1102.5 272.403L1106.91 272.403C1106.86 272.832 1106.84 273.268 1106.84 273.71C1106.84 280.177 1112.08 285.421 1118.55 285.421C1125.01 285.421 1130.26 280.177 1130.26 273.71C1130.26 267.243 1125.01 262 1118.55 262L1102.5 262Z" stroke-width="2" stroke="black" mask="url(#stroke46_1585_102)"/>
+</g>
+<g id="AP049MIMIC">
+<use xlink:href="#stroke47_1585_102" fill="#00FF00"/>
+<mask id="stroke48_1585_102" fill="white">
+<use xlink:href="#stroke47_1585_102"/>
+</mask>
+<path d="M1231.76 342L1231.76 352.403L1227.35 352.403C1227.4 352.832 1227.42 353.268 1227.42 353.71C1227.42 360.177 1222.18 365.421 1215.71 365.421C1209.24 365.421 1204 360.177 1204 353.71C1204 347.243 1209.24 342 1215.71 342L1231.76 342Z" stroke-width="2" stroke="black" mask="url(#stroke48_1585_102)"/>
+</g>
+<g id="AP032MIMIC">
+<use xlink:href="#stroke49_1585_102" fill="#00FF00"/>
+<mask id="stroke50_1585_102" fill="white">
+<use xlink:href="#stroke49_1585_102"/>
+</mask>
+<path d="M896 453.758L885.597 453.758L885.597 449.349C885.168 449.396 884.732 449.421 884.29 449.421C877.823 449.421 872.579 444.178 872.579 437.711C872.579 431.243 877.823 426 884.29 426C890.757 426 896 431.244 896 437.711L896 453.758Z" stroke-width="2" stroke="black" mask="url(#stroke50_1585_102)"/>
+</g>
+<g id="AP043MIMIC">
+<use xlink:href="#stroke51_1585_102" fill="#00FF00"/>
+<mask id="stroke52_1585_102" fill="white">
+<use xlink:href="#stroke51_1585_102"/>
+</mask>
+<path d="M134.742 703L134.742 713.403L139.151 713.403C139.104 713.832 139.079 714.268 139.079 714.71C139.079 721.177 144.322 726.421 150.789 726.421C157.257 726.421 162.5 721.177 162.5 714.71C162.5 708.243 157.256 703 150.789 703L134.742 703Z" stroke-width="2" stroke="black" mask="url(#stroke52_1585_102)"/>
+</g>
+<g id="AP065MIMIC">
+<use xlink:href="#stroke53_1585_102" fill="#00FF00"/>
+<mask id="stroke54_1585_102" fill="white">
+<use xlink:href="#stroke53_1585_102"/>
+</mask>
+<path d="M134.742 895L134.742 905.403L139.151 905.403C139.104 905.832 139.079 906.268 139.079 906.71C139.079 913.177 144.322 918.421 150.789 918.421C157.257 918.421 162.5 913.177 162.5 906.71C162.5 900.243 157.256 895 150.789 895L134.742 895Z" stroke-width="2" stroke="black" mask="url(#stroke54_1585_102)"/>
+</g>
+<g id="Group 404">
+<path id="Vector 970" d="M1112 187.422L1124 199.422" stroke="black"/>
+<path id="Vector 971" d="M1112 199.422L1124 187.422" stroke="black"/>
+</g>
+<g id="Group 403">
+<path id="Rectangle 2106" d="M407 206H507L498.569 242H415.431L407 206Z" fill="white"/>
+<text id="FILTER 10LAA10AT003" fill="black" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="435.906" y="223.273">FILTER&#10;</tspan><tspan x="414.812" y="235.273">10LAA10AT003</tspan></text>
+</g>
+<g id="Ellipse 558">
+<path d="M1189 146.291L1218 135L1247 146.291V206H1189V146.291Z" fill="white"/>
+<mask id="stroke55_1585_102" fill="white">
+<path d="M1189 146.291L1218 135L1247 146.291V206H1189V146.291Z"/>
+</mask>
+<path d="M1247 146.291L1218 135L1189 146.291V206H1247V146.291Z" stroke-width="2" stroke="black" mask="url(#stroke55_1585_102)"/>
+</g>
+<rect id="Rectangle 1963" x="1235" y="147" width="7" height="56" fill="black"/>
+<g id="AM018MIMIC">
+<rect id="Rectangle 1953" x="877.5" y="229.5" width="12" height="14" fill="#00FF00" stroke="black"/>
+<g id="Ellipse 561">
+<ellipse cx="875.5" cy="301" rx="8.5" ry="4" fill="#00FF00"/>
+<mask id="stroke56_1585_102" fill="white">
+<path d="M884 301C884 303.209 880.194 305 875.5 305C870.806 305 867 303.209 867 301C867 298.791 870.806 297 875.5 297C880.194 297 884 298.791 884 301Z"/>
+</mask>
+<ellipse cx="875.5" cy="301" rx="8.5" ry="4" stroke-width="2" stroke="black" mask="url(#stroke56_1585_102)"/>
+</g>
+<g id="Ellipse 562">
+<ellipse cx="891.5" cy="301" rx="8.5" ry="4" fill="#00FF00"/>
+<mask id="stroke57_1585_102" fill="white">
+<path d="M900 301C900 303.209 896.194 305 891.5 305C886.806 305 883 303.209 883 301C883 298.791 886.806 297 891.5 297C896.194 297 900 298.791 900 301Z"/>
+</mask>
+<ellipse cx="891.5" cy="301" rx="8.5" ry="4" stroke-width="2" stroke="black" mask="url(#stroke57_1585_102)"/>
+</g>
+<rect id="Rectangle 1954" x="882.5" y="244.5" width="2" height="57" fill="#00FF00" stroke="black"/>
+</g>
+<g id="AM033MIMIC">
+<rect id="Rectangle 1953_2" x="877.5" y="673.5" width="12" height="14" fill="#00FF00" stroke="black"/>
+<g id="Ellipse 561_2">
+<ellipse cx="875.5" cy="745" rx="8.5" ry="4" fill="#00FF00"/>
+<mask id="stroke58_1585_102" fill="white">
+<path d="M884 745C884 747.209 880.194 749 875.5 749C870.806 749 867 747.209 867 745C867 742.791 870.806 741 875.5 741C880.194 741 884 742.791 884 745Z"/>
+</mask>
+<ellipse cx="875.5" cy="745" rx="8.5" ry="4" stroke-width="2" stroke="black" mask="url(#stroke58_1585_102)"/>
+</g>
+<g id="Ellipse 562_2">
+<ellipse cx="891.5" cy="745" rx="8.5" ry="4" fill="#00FF00"/>
+<mask id="stroke59_1585_102" fill="white">
+<path d="M900 745C900 747.209 896.194 749 891.5 749C886.806 749 883 747.209 883 745C883 742.791 886.806 741 891.5 741C896.194 741 900 742.791 900 745Z"/>
+</mask>
+<ellipse cx="891.5" cy="745" rx="8.5" ry="4" stroke-width="2" stroke="black" mask="url(#stroke59_1585_102)"/>
+</g>
+<rect id="Rectangle 1954_2" x="882.5" y="688.5" width="2" height="57" fill="#00FF00" stroke="black"/>
+</g>
+<g id="SUGARBATCHCONTROL">
+<rect id="Rectangle 2237" x="987" y="460" width="132" height="34" fill="black" stroke-width="2" stroke="white"/>
+<text id="BATCH CONTROL" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="997.797" y="482.273">BATCH CONTROL</tspan></text>
+<g id="Group 406">
+<rect id="Rectangle 2238" x="1095.5" y="470.5" width="13" height="13" fill="black" stroke="white"/>
+<path id="Vector 990" d="M1098 474H1106" stroke="white"/>
+<path id="Vector 991_2" d="M1098 477H1106" stroke="white"/>
+<path id="Vector 992" d="M1098 480H1106" stroke="white"/>
+</g>
+</g>
+<g id="LEMONADEBATCHCONTROL">
+<rect id="Rectangle 2237_2" x="987" y="846" width="132" height="34" fill="black" stroke-width="2" stroke="white"/>
+<text id="BATCH CONTROL_2" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="997.797" y="868.273">BATCH CONTROL</tspan></text>
+<g id="Group 406_2">
+<rect id="Rectangle 2238_2" x="1095.5" y="856.5" width="13" height="13" fill="black" stroke="white"/>
+<path id="Vector 990_2" d="M1098 860H1106" stroke="white"/>
+<path id="Vector 991_3" d="M1098 863H1106" stroke="white"/>
+<path id="Vector 992_2" d="M1098 866H1106" stroke="white"/>
+</g>
+</g>
+<g id="SUGARBATCHSTART">
+<rect id="Rectangle 2237_3" x="1057" y="418" width="62" height="34" fill="#00FF00" stroke-width="2" stroke="white"/>
+<text id="START" fill="black" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1070.42" y="440.273">START</tspan></text>
+</g>
+<g id="LEMONADEBATCHSTART">
+<rect id="Rectangle 2237_4" x="1057" y="804" width="62" height="34" fill="#00FF00" stroke-width="2" stroke="white"/>
+<text id="START_2" fill="black" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1070.42" y="826.273">START</tspan></text>
+</g>
+<g id="VERIFYBATCH">
+<rect id="Rectangle 2237_5" x="508" y="957" width="99" height="34" fill="black" stroke-width="2" stroke="white"/>
+<text id="VERIFY BATCH" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="515.312" y="979.273">VERIFY BATCH</tspan></text>
+</g>
+<g id="SUGARBATCHSTOP">
+<rect id="Rectangle 2237_6" x="987" y="418" width="62" height="34" fill="#FF0000" stroke-width="2" stroke="white"/>
+<text id="STOP" fill="black" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1003.94" y="440.273">STOP</tspan></text>
+</g>
+<g id="LEMONADEBATCHSTOP">
+<rect id="Rectangle 2237_7" x="987" y="804" width="62" height="34" fill="#FF0000" stroke-width="2" stroke="white"/>
+<text id="STOP_2" fill="black" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1003.94" y="826.273">STOP</tspan></text>
+</g>
+<g id="BB057HELP">
+<rect id="Rectangle 2237_8" x="383" y="849" width="14" height="14" fill="black" stroke-width="2" stroke="white"/>
+<text id="?" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="386.484" y="861.273">?</tspan></text>
+</g>
+<g id="AA017LOCK">
+<path d="M625.5 874.6L625.418 874.597C625.416 874.596 625.414 874.596 625.412 874.596C625.441 874.599 625.471 874.6 625.5 874.6Z" fill="white"/>
+<path d="M625.5 868C626.643 868 627.396 868.537 627.836 869.245C628.255 869.922 628.38 870.734 628.38 871.353H629V877H622V871.353H622.62C622.62 870.734 622.746 869.922 623.165 869.245C623.604 868.537 624.357 868 625.5 868ZM625.5 872.906C625.017 872.906 624.625 873.285 624.625 873.753C624.625 874.012 624.746 874.243 624.935 874.399C624.93 874.395 624.924 874.391 624.919 874.386L624.625 875.447H626.375L626.081 874.386C626.077 874.391 626.071 874.394 626.066 874.398C626.255 874.243 626.375 874.012 626.375 873.753C626.375 873.285 625.984 872.906 625.5 872.906ZM625.5 869.059C624.777 869.059 624.363 869.37 624.102 869.79C623.822 870.243 623.714 870.843 623.714 871.353H627.287C627.287 870.843 627.179 870.243 626.898 869.79C626.637 869.369 626.223 869.059 625.5 869.059Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</g>
+<g id="AA015LOCK">
+<path d="M752.5 771.6L752.418 771.597C752.416 771.596 752.414 771.596 752.412 771.596C752.441 771.599 752.471 771.6 752.5 771.6Z" fill="white"/>
+<path d="M752.5 765C753.643 765 754.396 765.537 754.836 766.245C755.255 766.922 755.38 767.734 755.38 768.353H756V774H749V768.353H749.62C749.62 767.734 749.746 766.922 750.165 766.245C750.604 765.537 751.357 765 752.5 765ZM752.5 769.906C752.017 769.906 751.625 770.285 751.625 770.753C751.625 771.012 751.746 771.243 751.935 771.399C751.93 771.395 751.924 771.391 751.919 771.386L751.625 772.447H753.375L753.081 771.386C753.077 771.391 753.071 771.394 753.066 771.398C753.255 771.243 753.375 771.012 753.375 770.753C753.375 770.285 752.984 769.906 752.5 769.906ZM752.5 766.059C751.777 766.059 751.363 766.37 751.102 766.79C750.822 767.243 750.714 767.843 750.714 768.353H754.287C754.287 767.843 754.179 767.243 753.898 766.79C753.637 766.369 753.223 766.059 752.5 766.059Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+</g>
+<g id="AA018LOCK">
+<path d="M1169.5 161.6L1169.42 161.597C1169.42 161.596 1169.41 161.596 1169.41 161.596C1169.44 161.599 1169.47 161.6 1169.5 161.6Z" fill="#FFFF00"/>
+<path d="M1169.5 155C1170.64 155 1171.4 155.537 1171.84 156.245C1172.25 156.922 1172.38 157.734 1172.38 158.353H1173V164H1166V158.353H1166.62C1166.62 157.734 1166.75 156.922 1167.16 156.245C1167.6 155.537 1168.36 155 1169.5 155ZM1169.5 159.906C1169.02 159.906 1168.63 160.285 1168.63 160.753C1168.63 161.012 1168.75 161.243 1168.93 161.399C1168.93 161.395 1168.92 161.391 1168.92 161.386L1168.63 162.447H1170.38L1170.08 161.386C1170.08 161.391 1170.07 161.394 1170.07 161.398C1170.25 161.243 1170.38 161.012 1170.38 160.753C1170.38 160.285 1169.98 159.906 1169.5 159.906ZM1169.5 156.059C1168.78 156.059 1168.36 156.37 1168.1 156.79C1167.82 157.243 1167.71 157.843 1167.71 158.353H1171.29C1171.29 157.843 1171.18 157.243 1170.9 156.79C1170.64 156.369 1170.22 156.059 1169.5 156.059Z" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFF00"/>
+</g>
+<g id="AN019LOCK">
+<path d="M1169.5 241.6L1169.42 241.597C1169.42 241.596 1169.41 241.596 1169.41 241.596C1169.44 241.599 1169.47 241.6 1169.5 241.6Z" fill="#FFFF00"/>
+<path d="M1169.5 235C1170.64 235 1171.4 235.537 1171.84 236.245C1172.25 236.922 1172.38 237.734 1172.38 238.353H1173V244H1166V238.353H1166.62C1166.62 237.734 1166.75 236.922 1167.16 236.245C1167.6 235.537 1168.36 235 1169.5 235ZM1169.5 239.906C1169.02 239.906 1168.63 240.285 1168.63 240.753C1168.63 241.012 1168.75 241.243 1168.93 241.399C1168.93 241.395 1168.92 241.391 1168.92 241.386L1168.63 242.447H1170.38L1170.08 241.386C1170.08 241.391 1170.07 241.394 1170.07 241.398C1170.25 241.243 1170.38 241.012 1170.38 240.753C1170.38 240.285 1169.98 239.906 1169.5 239.906ZM1169.5 236.059C1168.78 236.059 1168.36 236.37 1168.1 236.79C1167.82 237.243 1167.71 237.843 1167.71 238.353H1171.29C1171.29 237.843 1171.18 237.243 1170.9 236.79C1170.64 236.369 1170.22 236.059 1169.5 236.059Z" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFF00"/>
+</g>
+<g id="AA012LOCK">
+<path d="M960.5 503.6L960.418 503.597C960.416 503.596 960.414 503.596 960.412 503.596C960.441 503.599 960.471 503.6 960.5 503.6Z" fill="#FFFF00"/>
+<path d="M960.5 497C961.643 497 962.396 497.537 962.836 498.245C963.255 498.922 963.38 499.734 963.38 500.353H964V506H957V500.353H957.62C957.62 499.734 957.746 498.922 958.165 498.245C958.604 497.537 959.357 497 960.5 497ZM960.5 501.906C960.017 501.906 959.625 502.285 959.625 502.753C959.625 503.012 959.746 503.243 959.935 503.399C959.93 503.395 959.924 503.391 959.919 503.386L959.625 504.447H961.375L961.081 503.386C961.077 503.391 961.071 503.394 961.066 503.398C961.255 503.243 961.375 503.012 961.375 502.753C961.375 502.285 960.984 501.906 960.5 501.906ZM960.5 498.059C959.777 498.059 959.363 498.37 959.102 498.79C958.822 499.243 958.714 499.843 958.714 500.353H962.287C962.287 499.843 962.179 499.243 961.898 498.79C961.637 498.369 961.223 498.059 960.5 498.059Z" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFF00"/>
+</g>
+<g id="AA010LOCK">
+<path d="M752.5 676.6L752.418 676.597C752.416 676.596 752.414 676.596 752.412 676.596C752.441 676.599 752.471 676.6 752.5 676.6Z" fill="#FFFF00"/>
+<path d="M752.5 670C753.643 670 754.396 670.537 754.836 671.245C755.255 671.922 755.38 672.734 755.38 673.353H756V679H749V673.353H749.62C749.62 672.734 749.746 671.922 750.165 671.245C750.604 670.537 751.357 670 752.5 670ZM752.5 674.906C752.017 674.906 751.625 675.285 751.625 675.753C751.625 676.012 751.746 676.243 751.935 676.399C751.93 676.395 751.924 676.391 751.919 676.386L751.625 677.447H753.375L753.081 676.386C753.077 676.391 753.071 676.394 753.066 676.398C753.255 676.243 753.375 676.012 753.375 675.753C753.375 675.285 752.984 674.906 752.5 674.906ZM752.5 671.059C751.777 671.059 751.363 671.37 751.102 671.79C750.822 672.243 750.714 672.843 750.714 673.353H754.287C754.287 672.843 754.179 672.243 753.898 671.79C753.637 671.369 753.223 671.059 752.5 671.059Z" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFF00"/>
+</g>
+<g id="AA008LOCK">
+<path d="M643.5 407.6L643.418 407.597C643.416 407.596 643.414 407.596 643.412 407.596C643.441 407.599 643.471 407.6 643.5 407.6Z" fill="#FFFF00"/>
+<path d="M643.5 401C644.643 401 645.396 401.537 645.836 402.245C646.255 402.922 646.38 403.734 646.38 404.353H647V410H640V404.353H640.62C640.62 403.734 640.746 402.922 641.165 402.245C641.604 401.537 642.357 401 643.5 401ZM643.5 405.906C643.017 405.906 642.625 406.285 642.625 406.753C642.625 407.012 642.746 407.243 642.935 407.399C642.93 407.395 642.924 407.391 642.919 407.386L642.625 408.447H644.375L644.081 407.386C644.077 407.391 644.071 407.394 644.066 407.398C644.255 407.243 644.375 407.012 644.375 406.753C644.375 406.285 643.984 405.906 643.5 405.906ZM643.5 402.059C642.777 402.059 642.363 402.37 642.102 402.79C641.822 403.243 641.714 403.843 641.714 404.353H645.287C645.287 403.843 645.179 403.243 644.898 402.79C644.637 402.369 644.223 402.059 643.5 402.059Z" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFF00"/>
+</g>
+<rect id="BB002MIMIC" x="324" y="399" width="5" height="54" fill="#00FF00"/>
+<rect id="BB016MIMIC" x="901" y="260" width="5" height="54" fill="#00FF00"/>
+<rect id="BB031MIMIC" x="901" y="703" width="5" height="54" fill="#00FF00"/>
+<rect id="BB063MIMIC" x="899" y="897" width="5" height="54" fill="#00FF00"/>
+<rect id="BB013MIMIC" x="448" y="668" width="5" height="54" fill="#00FF00"/>
+<rect id="BB057MIMIC" x="448" y="860" width="5" height="54" fill="#00FF00"/>
+<rect id="BB017MIMIC" x="1236" y="148" width="5" height="54" fill="#00FF00"/>
+</g>
+<defs>
+<clipPath id="clip0_1585_102">
+<rect width="1920" height="1080" fill="white"/>
+</clipPath>
+<path id="stroke0_1585_102" d="M1102 205.422L1102 195.019L1106.41 195.019C1106.36 194.59 1106.34 194.153 1106.34 193.712C1106.34 187.244 1111.58 182.001 1118.05 182.001C1124.52 182.001 1129.76 187.245 1129.76 193.712C1129.76 200.179 1124.51 205.422 1118.05 205.422L1102 205.422Z"/>
+<path id="stroke9_1585_102" d="M344 284.909L344 266.091L332.774 274.455L332.774 264L331.225 264L331.225 274.454L320 266.091L320 284.909L331.225 276.545L331.225 287L332.774 287L332.774 276.545L344 284.909Z"/>
+<path id="stroke11_1585_102" d="M443.091 353L461.909 353L453.545 341.774L464 341.774L464 340.225L453.546 340.225L461.909 329L443.091 329L451.455 340.225L441 340.225L441 341.774L451.455 341.774L443.091 353Z"/>
+<path id="stroke13_1585_102" d="M882.091 550L900.909 550L892.545 538.774L903 538.774L903 537.225L892.546 537.225L900.909 526L882.091 526L890.455 537.225L880 537.225L880 538.774L890.455 538.774L882.091 550Z"/>
+<path id="stroke15_1585_102" d="M587 233.909L587 215.091L575.774 223.455L575.774 213L574.225 213L574.225 223.454L563 215.091L563 233.909L574.225 225.545L574.225 236L575.774 236L575.774 225.545L587 233.909Z"/>
+<path id="stroke17_1585_102" d="M587 448.909L587 430.091L575.774 438.455L575.774 428L574.225 428L574.225 438.454L563 430.091L563 448.909L574.225 440.545L574.225 451L575.774 451L575.774 440.545L587 448.909Z"/>
+<path id="stroke19_1585_102" d="M1127 363.909L1127 345.091L1115.77 353.455L1115.77 343L1114.23 343L1114.23 353.454L1103 345.091L1103 363.909L1114.23 355.545L1114.23 366L1115.77 366L1115.77 355.545L1127 363.909Z"/>
+<path id="stroke21_1585_102" d="M696 717.909L696 699.091L684.774 707.455L684.774 697L683.225 697L683.225 707.454L672 699.091L672 717.909L683.225 709.545L683.225 720L684.774 720L684.774 709.545L696 717.909Z"/>
+<path id="stroke23_1585_102" d="M569 915.909L569 897.091L557.774 905.455L557.774 895L556.225 895L556.225 905.454L545 897.091L545 915.909L556.225 907.545L556.225 918L557.774 918L557.774 907.545L569 915.909Z"/>
+<path id="stroke25_1585_102" d="M696 812.909L696 794.091L684.774 802.455L684.774 792L683.225 792L683.225 802.454L672 794.091L672 812.909L683.225 804.545L683.225 815L684.774 815L684.774 804.545L696 812.909Z"/>
+<path id="stroke27_1585_102" d="M299 723.909L299 705.091L287.774 713.455L287.774 703L286.225 703L286.225 713.454L275 705.091L275 723.909L286.225 715.545L286.225 726L287.774 726L287.774 715.545L299 723.909Z"/>
+<path id="stroke29_1585_102" d="M299 915.909L299 897.091L287.774 905.455L287.774 895L286.225 895L286.225 905.454L275 897.091L275 915.909L286.225 907.545L286.225 918L287.774 918L287.774 907.545L299 915.909Z"/>
+<path id="stroke31_1585_102" d="M344 191.909L344 173.091L332.774 181.455L332.774 171L331.225 171L331.225 181.454L320 173.091L320 191.909L331.225 183.545L331.225 194L332.774 194L332.774 183.545L344 191.909Z"/>
+<path id="stroke33_1585_102" d="M208.758 177L208.758 187.403L204.349 187.403C204.396 187.832 204.421 188.268 204.421 188.71C204.421 195.177 199.178 200.421 192.711 200.421C186.243 200.421 181 195.177 181 188.71C181 182.243 186.244 177 192.711 177L208.758 177Z"/>
+<path id="stroke35_1585_102" d="M208.758 270L208.758 280.403L204.349 280.403C204.396 280.832 204.421 281.268 204.421 281.71C204.421 288.177 199.178 293.421 192.711 293.421C186.243 293.421 181 288.177 181 281.71C181 275.243 186.244 270 192.711 270L208.758 270Z"/>
+<path id="stroke37_1585_102" d="M466.758 434L466.758 444.403L462.349 444.403C462.396 444.832 462.421 445.268 462.421 445.71C462.421 452.177 457.178 457.421 450.711 457.421C444.243 457.421 439 452.177 439 445.71C439 439.243 444.244 434 450.711 434L466.758 434Z"/>
+<path id="stroke39_1585_102" d="M570.758 703L570.758 713.403L566.349 713.403C566.396 713.832 566.421 714.268 566.421 714.71C566.421 721.177 561.178 726.421 554.711 726.421C548.243 726.421 543 721.177 543 714.71C543 708.243 548.244 703 554.711 703L570.758 703Z"/>
+<path id="stroke41_1585_102" d="M697.758 895L697.758 905.403L693.349 905.403C693.396 905.832 693.421 906.268 693.421 906.71C693.421 913.177 688.178 918.421 681.711 918.421C675.243 918.421 670 913.177 670 906.71C670 900.243 675.244 895 681.711 895L697.758 895Z"/>
+<path id="stroke43_1585_102" d="M543 793L543 803.403L547.409 803.403C547.362 803.832 547.337 804.268 547.337 804.71C547.337 811.177 552.58 816.421 559.047 816.421C565.514 816.421 570.758 811.177 570.758 804.71C570.758 798.243 565.514 793 559.047 793L543 793Z"/>
+<path id="stroke45_1585_102" d="M1102.5 262L1102.5 272.403L1106.91 272.403C1106.86 272.832 1106.84 273.268 1106.84 273.71C1106.84 280.177 1112.08 285.421 1118.55 285.421C1125.01 285.421 1130.26 280.177 1130.26 273.71C1130.26 267.243 1125.01 262 1118.55 262L1102.5 262Z"/>
+<path id="stroke47_1585_102" d="M1231.76 342L1231.76 352.403L1227.35 352.403C1227.4 352.832 1227.42 353.268 1227.42 353.71C1227.42 360.177 1222.18 365.421 1215.71 365.421C1209.24 365.421 1204 360.177 1204 353.71C1204 347.243 1209.24 342 1215.71 342L1231.76 342Z"/>
+<path id="stroke49_1585_102" d="M896 453.758L885.597 453.758L885.597 449.349C885.168 449.396 884.732 449.421 884.29 449.421C877.823 449.421 872.579 444.178 872.579 437.711C872.579 431.243 877.823 426 884.29 426C890.757 426 896 431.244 896 437.711L896 453.758Z"/>
+<path id="stroke51_1585_102" d="M134.742 703L134.742 713.403L139.151 713.403C139.104 713.832 139.079 714.268 139.079 714.71C139.079 721.177 144.322 726.421 150.789 726.421C157.257 726.421 162.5 721.177 162.5 714.71C162.5 708.243 157.256 703 150.789 703L134.742 703Z"/>
+<path id="stroke53_1585_102" d="M134.742 895L134.742 905.403L139.151 905.403C139.104 905.832 139.079 906.268 139.079 906.71C139.079 913.177 144.322 918.421 150.789 918.421C157.257 918.421 162.5 913.177 162.5 906.71C162.5 900.243 157.256 895 150.789 895L134.742 895Z"/>
+</defs>
+</svg>

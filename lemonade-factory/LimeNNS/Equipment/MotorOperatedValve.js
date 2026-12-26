@@ -1,3 +1,5 @@
+import { Common } from "../Common.js";
+
 export class MotorOperatedValve {
     travelTime = 5;
     position = 0;
@@ -10,6 +12,19 @@ export class MotorOperatedValve {
         if (closeSupply) {
             this.supply.close();
         }
+    }
+
+    step(dt) {
+        if (!this.supply.energized()) {
+            return;
+        }
+        let target;
+        if (Number.isNaN(this.demand)) {
+            target = this.commandOpen ? 1 : 0;
+        } else {
+            target = this.commandOpen ? this.demand : this.position;
+        }
+        this.position = Common.moveToward(this.position, target, dt / this.travelTime);
     }
 
     energized() {
@@ -29,11 +44,15 @@ export class MotorOperatedValve {
     }
 
     setDemand(Dem) {
-        this.demand = clamp(Dem, 0, 1);
+        this.demand = Common.clamp(Dem, 0, 1);
     }
 
     isOpen() {
-        return position > 0;
+        return this.position > 0;
+    }
+
+    active() {
+        return this.isOpen();
     }
 
     getPosition() {

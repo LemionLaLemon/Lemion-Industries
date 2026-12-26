@@ -1,4 +1,4 @@
-import { Common, fposmod } from "../Common.js"
+import { Common } from "../Common.js"
 
 export class Bus {
     voltage = 120;
@@ -16,14 +16,14 @@ export class Bus {
         this.voltage = Voltage;
         this.nominalVoltage = Voltage;
         this.frequency = Frequency;
-        isSource = IsSource;
+        this.isSource = IsSource;
         this.ratedAmps = RatedAmps;
-        powered = true;
+        this.powered = true;
     }
 
     step(dt) {
         if (this.isSource && this.powered && this.autoPhase) {
-            this.phase = fposmod(this.phase + (2 * Math.PI) * this.frequency * dt, (2 * Math.Pi));
+            this.phase = Common.fposmod(this.phase + (2 * Math.PI) * this.frequency * dt, (2 * Math.PI));
         }
     }
 
@@ -59,10 +59,16 @@ export class Bus {
         if (this.isSource) {
             return this.powered ? this.phase : 0;
         }
+        for (const link of this.feeds) {
+            if (link.closed && link.upstream.energized()) {
+                return Common.fposmod(link.upstream.getPhase() + link.phaseShift, 2 * Math.PI);
+            }
+        }
+        return 0;
     }
 
     getLoad() {
-        total = 0;
+        let total = 0;
         for (const link of this.taps) {
             total += link.getLoad();
         }
@@ -70,7 +76,7 @@ export class Bus {
     }
 
     getAmps() {
-        v = this.getVoltage();
+        const v = this.getVoltage();
         if (v <= 0) {
             return 0;
         }

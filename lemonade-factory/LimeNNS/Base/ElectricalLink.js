@@ -22,15 +22,15 @@ export class ElectricalLink {
     }
 
     getLoad() {
-        if (!energized()) {
+        if (!this.energized()) {
             return 0.0
         }
         if (this.downstream) {
             return this.downstream.getLoad()
         }
-        total = 0
-        for (const load of loads) {
-            total += load.call()
+        let total = 0
+        for (const load of this.loads) {
+            total += load()
         }
         return total
     }

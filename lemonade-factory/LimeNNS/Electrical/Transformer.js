@@ -6,12 +6,12 @@ export class Transformer extends ElectricalLink {
 
     constructor(from, to, source_voltage, output_voltage, RatedKva = 10000) {
         super(from, to);
-        ratio = output_voltage / source_voltage;
+        this.ratio = output_voltage / source_voltage;
         this.ratedKva = RatedKva;
     }
 
     getKva() {
-        return this.getLoad / Common.PowerFactor;
+        return this.getLoad() / Common.PowerFactor;
     }
 
     getLoading() {
