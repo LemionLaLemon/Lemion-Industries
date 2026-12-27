@@ -1,14 +1,9 @@
 #factoryhmi {
-    display: block;
     user-select: none;
-    max-width: 100vw;
-    width: 100%;
-    height: auto;
 }
 
 #factoryhmi svg {
     display: block;
-    user-select: none;
     width: 100%;
     height: auto;
 }
@@ -113,4 +108,15 @@
 
 .alarm {
     animation: blink 0.5s step-end infinite;
+}
+
+@media (max-width: 1100px) {
+    #factoryhmi {
+        overflow-x: auto;
+    }
+
+    #factoryhmi svg {
+        width: 1400px;
+        max-height: none;
+    }
 }

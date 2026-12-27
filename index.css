@@ -30,7 +30,15 @@ nav {
 }
 
 main{
+    display: flex;
+    flex-direction: column;
     flex: 1;
+    gap: 1em;
+    margin-top: 1em;
+}
+
+hr {
+    color: #fff;
 }
 
 .centered{
@@ -90,6 +98,11 @@ ul {
     padding: 1em;
 }
 
+.mainitem img {
+    max-width: 100%;
+    height: auto;
+}
+
 h1, h2, h3 {
     margin: 0 0 0.5em;
 }
@@ -130,17 +143,35 @@ dialog {
     margin-bottom: 1.5em;
 }
 
+.announcements {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+    gap: 1em;
+}
+
+.tall {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+}
+
 dialog h1 {
     font-size: 20px;
 }
 
-input[type="text"] {
-    border: 1px solid #fff;
-    background-color: #000;
-    color: #fff;
+#lst-converter {
+    align-self: center;
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
 }
 
-input[type="number"] {
+#lst-converter-conversion {
+    align-self: center;
+    gap: 1em;
+}
+
+input[type="text"], input[type="number"], input[type="date"], input[type="time"] {
     border: 1px solid #fff;
     background-color: #000;
     color: #fff;
@@ -149,4 +180,39 @@ input[type="number"] {
 input[type="number"]::-webkit-inner-spin-button,
 input[type="number"]::-webkit-outer-spin-button {
   opacity: 1;
+}
+
+.vertical {
+    display: flex;
+    flex-direction: column;
+}
+
+.horizontal {
+    display: flex;
+    flex-direction: row;
+}
+
+@media (max-width: 1100px) {
+    .announcements {
+        grid-template-columns: 1fr;
+    }
+
+    .tall {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    #lst-converter {
+        width: auto;
+        align-self: stretch;
+    }
+}
+
+#lst-converter-conversion input {
+    font-size: 20px;
+}
+
+#lst-converter-conversion .vertical {
+    font-size: 24px;
+    gap: 5px;
 }

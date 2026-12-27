@@ -15,41 +15,101 @@
 	<!--"Process Overview" page-->
 	<main>
 		<h1>Announcements</h1>
-		<div class="mainitem">
-			<div class="text">
-				<h2>ApparatusBench Pre-Release</h2>
-				<p>Apparatusbench is the program Lemion Industries uses for Piping and Instrument Diagrams, and it is now available to use.</p>
-				<p>ApparatusBench is currently in really very beta, so some features may not work as expected, and the source code is not release yet.</p>
-				<p>Feedback can be submitted to <a href="mailto:lemiondx@gmail.com?subject=ApparatusBench Feedback">Lemion's Email</a></p>
-				<a class="newtab" target="_blank" href="https://github.com/LemionLaLemon/Apparatusbench/releases/tag/Prerelease-0.1.0">View on Github (Pre-release 0.1.0) </a>
+		<div class="announcements">
+			<div class="mainitem">
+				<div class="text">
+					<h2>ApparatusBench Pre-Release</h2>
+					<p>Apparatusbench is the program Lemion Industries uses for Piping and Instrument Diagrams, and it is now available to use.</p>
+					<p>ApparatusBench is currently in really very beta, so some features may not work as expected, and the source code is not release yet.</p>
+					<p>Feedback can be submitted to <a href="mailto:lemiondx@gmail.com?subject=ApparatusBench Feedback">Lemion's Email</a></p>
+					<a class="newtab" target="_blank" href="https://github.com/LemionLaLemon/Apparatusbench/releases/tag/Prerelease-0.1.0">View on Github (Pre-release 0.1.0) </a>
+				</div>
+			</div>
+			<div class="mainitem">
+				<img src="/static/meteobench.png" alt="MeteoBench software box art" style="max-width: 15em; height: auto; align-self: center;">
+				<div class="text">
+					<h2>Launch of MeteoBench</h2>
+					<p>It works so<br>yeet</p>
+					<p>Small meterological software used to read and plot .wlog v1 and v2 files.<br>Now includes:</p>
+					<ul>
+						<li>Plotting</li>
+						<li>Record validation</li>
+					</ul>
+					<a class="newtab" target="_blank" href="https://git.pdnode.com/Lemion/MeteoBench/releases">View on Pdnode Git </a>
+				</div>
+			</div>
+			<div class="mainitem tall">
+				<div class="text">
+					<h2>DSS Library in Collaboration with InterATOM Power</h2>
+					<p>InterATOM Power has requested Lemion Industries to collaborate on the Document Search Service Library.<br>We have provided them with the software and hostings.<br>InterATOM Documents are now properly catalogued and hosted on the DSS.</p>
+					<a class="newtab" target="_blank" href="https://dss.interatom.online/">Go to the InterATOM DSS </a>				<br>
+					<br>
+					<img src="/static/dss.png" alt="Screenshot of the InterATOM Document Search Service" style="max-height: 20em;">
+				</div>
 			</div>
 		</div>
-		<br>
-		<div class="mainitem">
-			<img src="/static/meteobench.png" alt="MeteoBench software box art" style="max-width: 15em; height: auto;">
-			<div class="text">
-				<h2>Launch of MeteoBench</h2>
-				<p>It works so<br>yeet</p>
-				<p>Small meterological software used to read and plot .wlog v1 and v2 files.<br>Now includes:</p>
-				<ul>
-					<li>Plotting</li>
-					<li>Record validation</li>
-				</ul>
-				<a class="newtab" target="_blank" href="https://git.pdnode.com/Lemion/MeteoBench/releases">View on Pdnode Git </a>
+		
+		<div class="mainitem" id="lst-converter">
+			<h2>Lemion Standard Time Converter</h2>
+			<p>Ever wanted to estimate about roughly how much longer I'd be awake<br>but I have a messed up sleep schedule?<br>Well today's your lucky day</p>
+			<p>Lemion Standard Time is currently <b>UTC-9</b></p>
+			<br>
+			<div class="horizontal" id="lst-converter-conversion">
+				<div class="vertical">
+					<span>Local Time</span>
+					<input type="date" name="" id="dateinput">
+					<input type="time" name="" id="timeinput">
+				</div>
+				<span style="align-self: center;"><-></span>
+				<div class="vertical">
+					<span>Lemion Time</span>
+					<input type="date" name="" id="dateoutput">
+					<input type="time" name="" id="timeoutput">
+				</div>
 			</div>
-		</div>
-		<br>
-		<div class="mainitem">
-			<div class="text">
-				<h2>DSS Library in Collaboration with InterATOM Power</h2>
-				<p>InterATOM Power has requested Lemion Industries to collaborate on the Document Search Service Library.<br>We have provided them with the software and hostings.<br>InterATOM Documents are now properly catalogued and hosted on the DSS.</p>
-				<a class="newtab" target="_blank" href="https://dss.interatom.online/">Go to the InterATOM DSS </a>				<br>
-				<br>
-				<img src="/static/dss.png" alt="Screenshot of the InterATOM Document Search Service" style="max-height: 20em;">
-			</div>
+			<p>I wake up at 8 AM sleep at 10 PM LST so figure that out</p>
 		</div>
 	</main>
 </body>
+<script>
+const LST = -9;
+const HOUR = 3600000;
+const localDate = document.querySelector("#dateinput");
+const localTime = document.querySelector("#timeinput");
+const lemionDate = document.querySelector("#dateoutput");
+const lemionTime = document.querySelector("#timeoutput");
+
+function toLemionTime() {
+	if (!localDate.value || !localTime.value) {
+		return;
+	}
+	const when = new Date(`${localDate.value}T${localTime.value}`);
+	const lst = new Date(when.getTime() + LST * HOUR).toISOString();
+	lemionDate.value = lst.slice(0, 10);
+	lemionTime.value = lst.slice(11, 16);
+}
+
+function toLocalTime() {
+	if (!lemionDate.value || !lemionTime.value) {
+		return;
+	}
+	const lst = new Date(`${lemionDate.value}T${lemionTime.value}Z`);
+	const when = new Date(lst.getTime() - LST * HOUR);
+	const [date, time] = when.toLocaleString("sv-SE").split(" ");
+	localDate.value = date;
+	localTime.value = time.slice(0, 5);
+}
+
+localDate.addEventListener("input", toLemionTime);
+localTime.addEventListener("input", toLemionTime);
+lemionDate.addEventListener("input", toLocalTime);
+lemionTime.addEventListener("input", toLocalTime);
+
+const [date, time] = new Date().toLocaleString("sv-SE").split(" ");
+localDate.value = date;
+localTime.value = time.slice(0, 5);
+toLemionTime();
+</script>
 <script type="speculationrules">
 {
 	"prerender": [{

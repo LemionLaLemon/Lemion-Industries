@@ -279,5 +279,13 @@ export function step(_dt) {
     updateCommand();
 }
 
+hmi.addEventListener("scroll", () => {
+    selectedEquipment = null;
+    command.hidden = true;
+    for (const set in panels) {
+        panels[set].hidden = true;
+    }
+})
+
 console.log("%cSTOP", "font-family: monospace; font-size: 32px; font-weight: bold; color: #f00; background: #000; padding: 5px; border: 1px solid #000;");
 console.log("%cThis console is monitored by your organization.", "font-family: monospace; font-weight: normal; font-size: 24px; color: #fff; background: #000; padding: 5px; border: 1px solid #000;");
