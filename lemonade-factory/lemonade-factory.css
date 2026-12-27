@@ -21,6 +21,18 @@
     cursor: not-allowed;
 }
 
+#factoryhmi .unavailable {
+    cursor: not-allowed !important;
+}
+
+#factoryhmi .unavailable rect {
+    fill: #000;
+}
+
+#factoryhmi .unavailable text {
+    fill: #fff;
+}
+
 #factoryhmi .off [fill="#00FF00"] {
     fill: #f00;
 }
@@ -66,6 +78,24 @@
 #command button.active {
     background-color: #fff;
     color: #000;
+}
+
+.batchcontrol {
+    position: absolute;
+    left: 1em;
+    top: 0px;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid white;
+    padding: 1em;
+    width: fit-content;
+    z-index: 1;
+}
+
+.horizontal {
+    display: flex;
+    flex-direction: row;
+    gap: 0.5em;
 }
 
 [hidden] {

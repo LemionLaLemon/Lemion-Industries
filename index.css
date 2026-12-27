@@ -133,3 +133,20 @@ dialog {
 dialog h1 {
     font-size: 20px;
 }
+
+input[type="text"] {
+    border: 1px solid #fff;
+    background-color: #000;
+    color: #fff;
+}
+
+input[type="number"] {
+    border: 1px solid #fff;
+    background-color: #000;
+    color: #fff;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  opacity: 1;
+}

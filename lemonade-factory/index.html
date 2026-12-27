@@ -14,11 +14,44 @@
 <body>
 	<script src="/components/navbar.js"></script>
 	<main>
+        <div id="factoryhmi"></div>
+
+        <div id="sugarbatchcontrol" class="batchcontrol" hidden>
+            <div class="horizontal">
+                <label for="SUGARSETPOINT">RATIO SETPOINT</label>
+                <input type="number" name="ratiosetpoint" id="ratiosetpoint" min="0" max="10" value="6.4" style="width: 4em;">
+                <span>: 1</span>
+            </div>
+            <div class="horizontal">
+                <label for="SUGARSETPOINT">VOLUME SETPOINT</label>
+                <input type="number" name="volumesetpoint" id="volumesetpoint" min="0" max="1000" value="850" style="width: 4em;">
+                <span>LITERS</span>
+            </div>
+            <div class="horizontal" style="margin-top: 1em;">
+                <button class="cancel" style="width: 100%; border: 1px solid #fff; padding: 2px;">CANCEL</button>
+                <button class="accept" style="width: 100%; border: 1px solid #fff; padding: 2px;">ACCEPT</button>
+            </div>
+        </div>
+        <div id="lemonadebatchcontrol" class="batchcontrol" hidden>
+            <div class="horizontal">
+                <label for="SUGARSETPOINT">RATIO SETPOINT</label>
+                <input type="number" name="ratiosetpoint" id="ratiosetpoint" min="0" max="10" value="1.33" style="width: 4em;">
+                <span>: 1</span>
+            </div>
+            <div class="horizontal">
+                <label for="SUGARSETPOINT">VOLUME SETPOINT</label>
+                <input type="number" name="volumesetpoint" id="volumesetpoint" min="0" max="1000" value="1000" style="width: 4em;">
+                <span>LITERS</span>
+            </div>
+            <div class="horizontal" style="margin-top: 1em;">
+                <button class="cancel" style="width: 100%; border: 1px solid #fff; padding: 2px;">CANCEL</button>
+                <button class="accept" style="width: 100%; border: 1px solid #fff; padding: 2px;">ACCEPT</button>
+            </div>
+        </div>
         <div id="command" hidden>
             <button id="commandstop" class="active">STOP</button>
             <button id="commandstart">START</button>
         </div>
-        <div id="factoryhmi"></div>
         <div id="tooltip" hidden>
             <span id="tooltiptext">This equipment is managed by your organization.</span>
         </div>
@@ -28,7 +61,7 @@
         <ul>
             <li>You are running your own unit of the Lemion Industries Lemonade Factory</li>
             <li>Green is stopped, red is running</li>
-            <li>Please maintain proper ratios or chemistry sampling will reject an entire batch :<<br>(5.55 Syrup : 1 Lemon Juice)</li>
+            <li>Please maintain proper ratios or chemistry sampling will reject an entire batch :<<br>(6.4 Water : 1 Sugar for syrup, 1.33 Syrup : 1 Lemon Juice for the lemonade)</li>
             <li>You are contributing to the global production amount of lemonade</li>
             <li>You will not be paid for your work,<br>but you may put "Control Room Operator, Lemion Industries Lemonade Factory"<br>on your CV</li>
         </ul>
