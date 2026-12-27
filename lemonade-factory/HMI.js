@@ -1,10 +1,13 @@
 import * as plant from "./Factory.js";
+import * as odesolve from "./s-130.js";
+odesolve.init(plant);
 
 const img = await fetch("/static/lemonadefactory.svg");
 let hmi = document.getElementById("factoryhmi");
 hmi.innerHTML = await img.text();
 
 const tooltip = document.querySelector("#tooltip");
+const tooltiptext = document.querySelector("#tooltiptext");
 const command = document.querySelector("#command");
 const commandstop = document.querySelector("#commandstop");
 const commandstart = document.querySelector("#commandstart");
@@ -30,13 +33,13 @@ function updateCommand() {
     if (!selectedEquipment) {
         return;
     }
-    const on = (selectedEquipment.startsWith("AP") || selectedEquipment.startsWith("AA") || selectedEquipment.startsWith("AM")) ? plant[selectedEquipment + "Breaker"].closed : plant[selectedEquipment].commandOpen;
+    const on = (selectedEquipment.startsWith("AP") || selectedEquipment.startsWith("AM")) ? plant[selectedEquipment + "Breaker"].closed : plant[selectedEquipment].commandOpen;
     commandstart.classList.toggle("active", on);
     commandstop.classList.toggle("active", !on);
 }
 
 function setCommand(on) {
-    if (selectedEquipment.startsWith("AP") || selectedEquipment.startsWith("AA") || selectedEquipment.startsWith("AM")) {
+    if (selectedEquipment.startsWith("AP") || selectedEquipment.startsWith("AM")) {
         plant[selectedEquipment + "Breaker"].closed = on;
     }
     if (selectedEquipment.startsWith("AA")) {
@@ -74,11 +77,11 @@ window.addEventListener("click", (e) => {
 
         if (tag.startsWith("AA")) {
             commandstop.textContent = "CLOSE";
-            document.querySelector("#commandstart").textContent = "OPEN"; 
+            commandstart.textContent = "OPEN"; 
         }
-        if (tag.startsWith("AP")) {
+        if (tag.startsWith("AP") || tag.startsWith("AM")) {
             commandstop.textContent = "STOP";
-            document.querySelector("#commandstart").textContent = "START"; 
+            commandstart.textContent = "START"; 
         }
         updateCommand();
     }
@@ -114,6 +117,13 @@ window.addEventListener("pointermove", (e) => {
     tooltip.hidden = !lock;
     if (!lock) {
         return;
+    }
+    if (lock.id == "AA009LOCK") {
+        tooltiptext.textContent = "10LAA10AA007 is currently open";
+    } else if (lock.id == "AA007LOCK") {
+        tooltiptext.textContent = "10LAA10AA009 is currently open";
+    } else {
+        tooltiptext.textContent = "This equipment is managed by your organization.";
     }
 });
 
@@ -157,4 +167,10 @@ export function step(_dt) {
             }
         }
     }
+    document.querySelector("#AA009LOCK").toggleAttribute("hidden", !plant.AA007.isOpen());
+    document.querySelector("#AA007LOCK").toggleAttribute("hidden", !plant.AA009.isOpen());
+    updateCommand();
 }
+
+console.log("%cSTOP", "font-family: monospace; font-size: 32px; font-weight: bold; color: #f00; background: #000; padding: 5px; border: 1px solid #000;");
+console.log("%cThis console is monitored by your organization.", "font-family: monospace; font-weight: normal; font-size: 24px; color: #fff; background: #000; padding: 5px; border: 1px solid #000;");

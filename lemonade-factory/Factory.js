@@ -171,6 +171,15 @@ tostep.push(AA017);
 export let TankA = new GenericContainer(-10, Units.CtoK(25), 0.1);
 tostep.push(new Link(BB001, TankA, 1));
 
+function interlocks(){
+    if (AA007.isOpen()){
+        AA009.commandOpen = false;
+    }
+    if (AA009.isOpen()){
+        AA007.commandOpen = false;
+    }
+}
+
 const dt = 1 / 10;
 export let lastTime = performance.now();
 export let accum = 0;
@@ -190,11 +199,11 @@ function mainLoop(currentTime) {
 
 function physicstostep(dt) {
     BusA.step(dt);
+    interlocks();
     for (const link of tostep) {
         link.step(dt);
     }
     step(dt);
-    console.log(BB002.fill_fraction());
 }
 
 requestAnimationFrame(mainLoop);

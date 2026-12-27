@@ -8,8 +8,8 @@
 </mask>
 <path d="M1102 205.422L1102 195.019L1106.41 195.019C1106.36 194.59 1106.34 194.153 1106.34 193.712C1106.34 187.244 1111.58 182.001 1118.05 182.001C1124.52 182.001 1129.76 187.245 1129.76 193.712C1129.76 200.179 1124.51 205.422 1118.05 205.422L1102 205.422Z" stroke-width="2" stroke="black" mask="url(#stroke1_1585_102)"/>
 </g>
-<rect id="Rectangle 2239" x="977" y="407" width="155" height="139" stroke-width="2" stroke="white"/>
-<rect id="Rectangle 2241" x="977" y="793" width="155" height="139" stroke-width="2" stroke="white"/>
+<rect id="Rectangle 2239" x="977" y="407" width="152" height="139" stroke-width="2" stroke="white"/>
+<rect id="Rectangle 2241" x="977" y="793" width="152" height="139" stroke-width="2" stroke="white"/>
 <path id="Vector 972" d="M93 189.5V190.5H172V189.5V188.5H93V189.5ZM181 189.5L171 183.726V195.274L181 189.5Z" fill="white"/>
 <path id="Vector 974" d="M93 282.5V283.5H172V282.5V281.5H93V282.5ZM181 282.5L171 276.726V288.274L181 282.5Z" fill="white"/>
 <path id="Vector 973" d="M209 182V183H310V182V181H209V182ZM319 182L309 176.226V187.774L319 182Z" fill="white"/>
@@ -224,8 +224,8 @@
 <text id="BATCH # RATIO MAX FLOW_2" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="988" y="898.273">BATCH #&#10;</tspan><tspan x="988" y="910.273">RATIO&#10;</tspan><tspan x="988" y="922.273">MAX FLOW</tspan></text>
 <text id="SUGARBATCHNUMBER" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1052" y="512.273">0</tspan></text>
 <text id="LEMONADEBATCHNUMBER" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1052" y="898.273">0</tspan></text>
-<text id="SUGARBATCHRATIO" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1052" y="524.273">1.5:1</tspan></text>
-<text id="LEMONADEBATCHRATIO" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1052" y="910.273">1.5:1</tspan></text>
+<text id="SUGARBATCHRATIO" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1052" y="524.273">6.4:1</tspan></text>
+<text id="LEMONADEBATCHRATIO" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1052" y="910.273">1.33:1</tspan></text>
 <text id="SUGARBATCHMAXFLOW" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1052" y="536.273">1.0</tspan></text>
 <text id="LEMONADEBATCHMAXFLOW" fill="white" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1052" y="922.273">1.0</tspan></text>
 <text id="ROTARY VALVE 10LAA10AA018" fill="#FFFF00" style="white-space: pre" xml:space="preserve" font-family="VCR OSD Mono" font-size="12" letter-spacing="0em"><tspan x="1073.81" y="164.273">ROTARY VALVE&#10;</tspan><tspan x="1073.81" y="176.273">10LAA10AA018</tspan></text>
@@ -535,6 +535,14 @@
 <g id="AA012LOCK">
 <path d="M960.5 503.6L960.418 503.597C960.416 503.596 960.414 503.596 960.412 503.596C960.441 503.599 960.471 503.6 960.5 503.6Z" fill="#FFFF00"/>
 <path d="M960.5 497C961.643 497 962.396 497.537 962.836 498.245C963.255 498.922 963.38 499.734 963.38 500.353H964V506H957V500.353H957.62C957.62 499.734 957.746 498.922 958.165 498.245C958.604 497.537 959.357 497 960.5 497ZM960.5 501.906C960.017 501.906 959.625 502.285 959.625 502.753C959.625 503.012 959.746 503.243 959.935 503.399C959.93 503.395 959.924 503.391 959.919 503.386L959.625 504.447H961.375L961.081 503.386C961.077 503.391 961.071 503.394 961.066 503.398C961.255 503.243 961.375 503.012 961.375 502.753C961.375 502.285 960.984 501.906 960.5 501.906ZM960.5 498.059C959.777 498.059 959.363 498.37 959.102 498.79C958.822 499.243 958.714 499.843 958.714 500.353H962.287C962.287 499.843 962.179 499.243 961.898 498.79C961.637 498.369 961.223 498.059 960.5 498.059Z" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFF00"/>
+</g>
+<g id="AA007LOCK">
+<path d="M521.5 306.6L521.418 306.597C521.416 306.596 521.414 306.596 521.412 306.596C521.441 306.599 521.471 306.6 521.5 306.6Z" fill="#FFFF00"/>
+<path d="M521.5 300C522.643 300 523.396 300.537 523.836 301.245C524.255 301.922 524.38 302.734 524.38 303.353H525V309H518V303.353H518.62C518.62 302.734 518.746 301.922 519.165 301.245C519.604 300.537 520.357 300 521.5 300ZM521.5 304.906C521.017 304.906 520.625 305.285 520.625 305.753C520.625 306.012 520.746 306.243 520.935 306.399C520.93 306.395 520.924 306.391 520.919 306.386L520.625 307.447H522.375L522.081 306.386C522.077 306.391 522.071 306.394 522.066 306.398C522.255 306.243 522.375 306.012 522.375 305.753C522.375 305.285 521.984 304.906 521.5 304.906ZM521.5 301.059C520.777 301.059 520.363 301.37 520.102 301.79C519.822 302.243 519.714 302.843 519.714 303.353H523.287C523.287 302.843 523.179 302.243 522.898 301.79C522.637 301.369 522.223 301.059 521.5 301.059Z" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFF00"/>
+</g>
+<g id="AA009LOCK">
+<path d="M400.5 243.6L400.418 243.597C400.416 243.596 400.414 243.596 400.412 243.596C400.441 243.599 400.471 243.6 400.5 243.6Z" fill="#FFFF00"/>
+<path d="M400.5 237C401.643 237 402.396 237.537 402.836 238.245C403.255 238.922 403.38 239.734 403.38 240.353H404V246H397V240.353H397.62C397.62 239.734 397.746 238.922 398.165 238.245C398.604 237.537 399.357 237 400.5 237ZM400.5 241.906C400.017 241.906 399.625 242.285 399.625 242.753C399.625 243.012 399.746 243.243 399.935 243.399C399.93 243.395 399.924 243.391 399.919 243.386L399.625 244.447H401.375L401.081 243.386C401.077 243.391 401.071 243.394 401.066 243.398C401.255 243.243 401.375 243.012 401.375 242.753C401.375 242.285 400.984 241.906 400.5 241.906ZM400.5 238.059C399.777 238.059 399.363 238.37 399.102 238.79C398.822 239.243 398.714 239.843 398.714 240.353H402.287C402.287 239.843 402.179 239.243 401.898 238.79C401.637 238.369 401.223 238.059 400.5 238.059Z" fill-rule="evenodd" clip-rule="evenodd" fill="#FFFF00"/>
 </g>
 <g id="AA010LOCK">
 <path d="M752.5 676.6L752.418 676.597C752.416 676.596 752.414 676.596 752.412 676.596C752.441 676.599 752.471 676.6 752.5 676.6Z" fill="#FFFF00"/>
