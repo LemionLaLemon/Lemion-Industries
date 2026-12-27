@@ -7,6 +7,7 @@ export class Filter extends GenericContainer {
     flushMass = 500;
     cleanBar = 0.2;
     dirtyBar = 1.5;
+    bar = 0;
     outlet = null;
     flush = null;
     drain = null;
@@ -39,5 +40,6 @@ export class Filter extends GenericContainer {
         }
         this.fouling -= Math.min(this.flush.flow_kgs, this.drain.flow_kgs) * dt / this.flushMass;
         this.fouling = Common.clamp(this.fouling, 0, 1);
+        this.bar = this.getBar();
     }
 }

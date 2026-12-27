@@ -15,8 +15,8 @@ const mimics = hmi.querySelectorAll("[id$='MIMIC']");
 
 const clickable = "[id^='AA'][id$='MIMIC'], [id^='AP'][id$='MIMIC'], [id^='AN'][id$='MIMIC'], [id^='AM'][id$='MIMIC']";
 const padding = 5;
-
 let selectedEquipment = null;
+const auto = ["AA008", "AA012", "AA010", "AA015", "AA017", "AA018", "AN019", "AM018", "AM033"];
 
 for (const group of document.querySelectorAll("#factoryhmi g[id$='MIMIC'], #factoryhmi g[id$='LOCK']")) {
     const box = group.getBBox();
@@ -24,7 +24,7 @@ for (const group of document.querySelectorAll("#factoryhmi g[id$='MIMIC'], #fact
     hitbox.setAttribute("x", box.x - padding);
     hitbox.setAttribute("y", box.y - padding);
     hitbox.setAttribute("width", (2 * padding) + box.width);
-    hitbox.setAttribute("height", (2* padding) + box.height);
+    hitbox.setAttribute("height", (2 * padding) + box.height);
     hitbox.setAttribute("fill", "transparent");
     group.prepend(hitbox);
 }
@@ -62,6 +62,12 @@ window.addEventListener("click", (e) => {
         return;
     }
 
+    if (auto.includes(tag)) {
+        selectedEquipment = null;
+        command.hidden = true;
+        return;
+    }
+
     if (selectedEquipment == tag) {
         command.hidden = true;
         selectedEquipment = null;
@@ -86,6 +92,13 @@ window.addEventListener("click", (e) => {
         updateCommand();
     }
 });
+
+for (const tag of auto) {
+    const mimic = hmi.querySelector(`#${tag}MIMIC`);
+    if (mimic) {
+        mimic.style.cursor = "not-allowed";
+    }
+}
 
 commandstop.addEventListener("click", () => setCommand(false));
 commandstart.addEventListener("click", () => setCommand(true));
@@ -143,17 +156,17 @@ export function step(_dt) {
             }
             continue;
         }
+        if (plant[tag]?.rpm !== undefined) {
+            const text = hmi.querySelector(`#${tag}RPM tspan`);
+            if (text) {
+                text.textContent = plant[tag].rpm.toFixed(0);
+            }
+        }
         if (!plant[tag]?.active) {
             continue;
         }
         if (tag.startsWith("AA") || tag.startsWith("AP")) {
             mimic.classList.toggle("off", plant[tag].active());
-        }
-        if (plant[tag].rpm !== undefined) {
-            const text = hmi.querySelector(`#${tag}RPM tspan`);
-            if (text) {
-                text.textContent = plant[tag].rpm.toFixed(0);
-            }
         }
         if (plant[tag].position !== undefined) {
             let demand = plant[tag].commandOpen ? 1 : 0;
@@ -167,6 +180,11 @@ export function step(_dt) {
             }
         }
     }
+    const filterBar = hmi.querySelector("#AT003BAR tspan");
+    if (filterBar) {
+        filterBar.textContent = plant.AT003.bar.toFixed(2);
+    }
+    filterBar.classList.toggle("alarm", plant.AT003.fouling > 0.46);
     document.querySelector("#AA009LOCK").toggleAttribute("hidden", !plant.AA007.isOpen());
     document.querySelector("#AA007LOCK").toggleAttribute("hidden", !plant.AA009.isOpen());
     updateCommand();

@@ -204,6 +204,7 @@ function physicstostep(dt) {
         link.step(dt);
     }
     step(dt);
+    console.log(AT003.bar);
 }
 
 requestAnimationFrame(mainLoop);

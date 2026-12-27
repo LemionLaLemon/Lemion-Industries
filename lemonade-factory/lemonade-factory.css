@@ -71,3 +71,16 @@
 [hidden] {
     display: none;
 }
+
+@keyframes blink {
+    0% {
+        fill: #f00;
+    }
+    50% {
+        fill: #ff0;
+    }
+}
+
+.alarm {
+    animation: blink 0.5s step-end infinite;
+}
